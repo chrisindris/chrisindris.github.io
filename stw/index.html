@@ -1,81 +1,832 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<title>A Home for Ideas | Work in Progress</title>
-		<link rel="stylesheet" href="latex.css/style.min.css">
-	</head>
-	<body class="text-justify">
-		<article>
-			<header>
-				<p><small>ACADEMIC HOME · WORK IN PROGRESS</small></p>
-				<h1>A home for ideas</h1>
-				<p class="author">Research, teaching, and notes</p>
-				<p><time datetime="2026-11">November 2026</time></p>
-			</header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teaching Dossier — Christopher Indris</title>
+  <meta name="description" content="Christopher Indris’s teaching philosophy, computer science courses, assignments, student feedback and research in education at Toronto Metropolitan University and the University of Toronto.">
+  <link rel="stylesheet" href="latex.css/style.min.css">
+  <link rel="stylesheet" href="dossier.css">
+  <link rel="icon" href="data:,">
+  <script defer src="dossier.js"></script>
+</head>
+<body class="dossier">
+<a class="skip" href="#philosophy">Skip to teaching philosophy</a>
+<div class="mobile-bar">
+  <button type="button" id="open-menu" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false">
+    <svg width="18" height="16" viewBox="0 0 18 16" aria-hidden="true"><path d="M0 2h18M0 8h18M0 14h18" stroke="currentColor" stroke-width="1.5"/></svg>
+    Contents
+  </button>
+  <a href="#overview">Teaching Dossier</a>
+</div>
+<dialog id="drawer" aria-label="Contents">
+  <button type="button" id="close-menu" autofocus>× &nbsp;Close</button>
+</dialog>
+<aside class="rail">
+  <nav id="contents" aria-label="Contents">
+    <a class="nav-title" href="#overview" aria-label="Contents, back to top">Contents <span aria-hidden="true">↑</span></a>
+    <a class="map-link" href="#cosmoscope">
+      <svg width="17" height="17" viewBox="0 0 18 18" aria-hidden="true" fill="currentColor">
+        <path d="M9 2 2 14h14ZM2 14 9 9l7 5M9 9V2" fill="none" stroke="currentColor"/>
+        <circle cx="9" cy="2.5" r="2"/><circle cx="2.5" cy="14" r="2"/><circle cx="15.5" cy="14" r="2"/><circle cx="9" cy="9" r="2"/>
+      </svg>Teaching map
+    </a>
+    <ul class="chapters">
+<li><a href="#philosophy"><span>01</span>Teaching Philosophy</a></li>
+<li><a href="#certificates"><span>02</span>Professional Development</a>
+<ul><li><a href="#cp9101">CP9101</a></li>
+<li><a href="#ta-orientation">TA/GA Orientation</a></li>
+<li><a href="#mentoring">Tri-Mentoring Program</a></li>
+</ul></li>
+<li><a href="#course-design"><span>03</span>Course Design</a>
+<ul><li><a href="#cs1xx">CS1xx Course Outline</a></li>
+</ul></li>
+<li><a href="#assignment-design"><span>04</span>Assignment Design</a>
+<ul><li><a href="#cs1-project">CS1 Project</a></li>
+</ul></li>
+<li><a href="#teaching-experience"><span>05</span>Teaching Experience</a>
+<ul><li><a href="#cps118">CPS118</a></li>
+<li><a href="#cps621">CPS621</a></li>
+<li><a href="#cps843">CPS843</a></li>
+<li><a href="#loops">CS1 Loops (MT1)</a></li>
+<li><a href="#conditionals">CS1 Conditionals (MT2)</a></li>
+<li><a href="#tutoring">Tutoring</a></li>
+</ul></li>
+<li><a href="#reflections"><span>06</span>Reflections</a>
+<ul><li><a href="#online-learning">Online Learning</a></li>
+<li><a href="#accessibility">Accessibility and Positionality</a></li>
+<li><a href="#ai-in-the-classroom">AI in the Classroom</a></li>
+</ul></li>
+<li><a href="#student-feedback"><span>07</span>Student Feedback</a>
+<ul><li><a href="#piazza">Piazza</a></li>
+<li><a href="#ta-feedback">TA Feedback</a></li>
+<li><a href="#mt1-feedback">MT1 Feedback</a></li>
+</ul></li>
+<li><a href="#research"><span>08</span>Pedagogical Research</a>
+<ul><li><a href="#ututors">ECO399: UTutors</a></li>
+<li><a href="#numi">NUMI</a></li>
+<li><a href="#mental-health">COVID-19 and Mental Health</a></li>
+</ul></li>
+<li><a href="#diversity"><span>09</span>Diversity Statement</a></li>
+<li><a href="#other-experiences"><span>10</span>Other Experiences</a>
+<ul><li><a href="#three-minute-thesis">My 3MT Talk</a></li>
+</ul></li>
+    </ul>
+  </nav>
+</aside>
+<main>
+  <article>
+    <header id="overview">
+      <h1>Teaching Dossier</h1>
+      <p class="author">Christopher Indris</p>
+      <p class="affiliation">Department of Computer Science<br>Toronto Metropolitan University</p>
+    </header>
+    <section id="cosmoscope" aria-label="Interactive map of teaching topics">
+      <svg class="network" viewBox="0 0 410 370" role="group" aria-label="Teaching map. Select a topic or use the arrow keys to explore connections.">
+        <g class="orbit" aria-hidden="true">
+          <circle cx="205" cy="185" r="143"/><circle cx="205" cy="185" r="106"/>
+        </g>
+        <g class="edges" aria-hidden="true"></g>
+        <g class="cosmoscope-node is-selected" transform="translate(205 185)" role="button" aria-label="Teaching Philosophy" aria-pressed="true" tabindex="0" data-node="philosophy">
+          <circle class="ring" r="61"/><circle r="56"/>
+          <text y="5"><tspan x="0" y="-4">Teaching</tspan><tspan x="0" y="16">Philosophy</tspan></text>
+        </g>
+        <g class="cosmoscope-node" transform="translate(134 61)" role="button" aria-label="Design" aria-pressed="false" tabindex="-1" data-node="design">
+          <circle class="ring" r="52"/><circle r="47"/>
+          <text y="5">Design</text>
+        </g>
+        <g class="cosmoscope-node" transform="translate(276 61)" role="button" aria-label="Teaching" aria-pressed="false" tabindex="-1" data-node="teaching">
+          <circle class="ring" r="52"/><circle r="47"/>
+          <text y="5">Teaching</text>
+        </g>
+        <g class="cosmoscope-node" transform="translate(348 185)" role="button" aria-label="Feedback" aria-pressed="false" tabindex="-1" data-node="feedback">
+          <circle class="ring" r="52"/><circle r="47"/>
+          <text y="5">Feedback</text>
+        </g>
+        <g class="cosmoscope-node" transform="translate(276 309)" role="button" aria-label="Reflection" aria-pressed="false" tabindex="-1" data-node="reflection">
+          <circle class="ring" r="52"/><circle r="47"/>
+          <text y="5">Reflection</text>
+        </g>
+        <g class="cosmoscope-node" transform="translate(134 309)" role="button" aria-label="Research" aria-pressed="false" tabindex="-1" data-node="research">
+          <circle class="ring" r="52"/><circle r="47"/>
+          <text y="5">Research</text>
+        </g>
+        <g class="cosmoscope-node" transform="translate(62 185)" role="button" aria-label="Access" aria-pressed="false" tabindex="-1" data-node="access">
+          <circle class="ring" r="52"/><circle r="47"/>
+          <text y="5">Access</text>
+        </g>
+      </svg>
+      <div class="map-text">
+        <p class="eyebrow">Teaching map</p>
+        <div id="topic" aria-live="polite" aria-atomic="true">
+          <h2>Teaching Philosophy</h2>
+          <p>“I prefer purposeful, low-stakes problem solving, with discussion of what students found easy or difficult.”</p>
+          <a href="#philosophy">Read my philosophy</a>
+        </div>
+        <p class="hint">Select a circle or use the arrow keys.</p>
+      </div>
+    </section>
+    <section aria-labelledby="philosophy">
+      <h2 id="philosophy"><span>01</span>Teaching Philosophy</h2>
+      <p>For CS professors, teaching need not be a secondary task that gets in the way of research; rather, their doctorate research training, adeptness with technology and ever-available diverse student body provides an ideal combination to research teaching itself (and, if the REB approves, more citations).</p>
+      <p>At the diverse institution that TMU is (and strives to be), I would avoid calling on students and allow individual reflection and a private vote (given available technology), followed by paired explanation, another vote, and instructor discussion. For ESL students, this gives time to develop responses without immediate public pressure as the alternative would accomplish nothing but instill Fear of Negative Evaluation (FNE). Similarly, professors must engage with accommodation-appropriate time and tool requests for assessments.</p>
+      <p>My tutoring experience has taught me to attend to students’ socioemotional state. Focus is everything; flow theory informs my aim to provide challenges students can sustain, maintaining the Zone of Proximal Development (ZPD) for as many students as possible. Any disruption should be handled promptly and discreetly; a break can also restore engagement. Disruptions may also arise from insensitive, outdated course material which the professor has the duty to filter.</p>
+      <p>As an Autistic academic who uses accommodations, I empathize with access needs via my personal experience. For willing professors, this may involve sharing their own access stories to humanize themselves and build connection with their class. I am deeply troubled by the stories I hear from fellow accommodated students of professors who are indifferent at best to accessibility policies despite mandates. Accessibility requires instructor involvement, including private follow-up after discrimination; personalized check-ins can help identify barriers and reach out to students.</p>
+      <p>I maintain an approachable demeanour on difficult days by way of self-talk. Past professors of mine used small gestures such as bringing snacks to be welcoming, though I would limit distractions by keeping snacks for lecture’s end. I make myself available so students feel comfortable seeking guidance, since those lacking connections with classmates and instructors may approach a course transactionally rather than attaining the joy of learning. I want these relationships to support fuller participation, a sense of community, enjoyment of class, and confidence in their understanding.</p>
+      <p>At the beginning of a course, we may all be strangers. Through mentorship, I learned to establish rapport while maintaining professional boundaries. To start, low-pressure icebreakers help hesitant students contribute. I follow up (and adjust lessons) attentively to responses and use my employment experiences to invite discussion. This becomes collaborative learning via Knowledge Community and Inquiry (KCI) on shared workspaces. These need moderation and appropriate permissions; TAs could moderate activities using familiar platforms such as Google Docs. For custom tools, I would lean on my experience building teaching tools for pedagogical study at UofT’s CORE Lab. These would need to be meticulously tested as a poor tool is disastrous for focus, but such is the cost of innovating.</p>
+      <p>Active learning need not be in a small classroom or even in small groups, however the professor must design the material presentation accordingly. Small groups may provide activities which resemble professional work, particularly in niche upper-year classes, with students excited to work on job-realistic tasks. This maintains engagement much more than mandatory attendance. Students need to understand why an equation or procedure is useful and what each component contributes. In statistics, motivating examples can clarify when a variable or concept applies. Connecting purpose with the details of code and mathematics supports durable understanding beyond procedural recall. For active learning, critical thinking can be primed with leading questions so that the students can formulate useful further questions and examine assumptions. When teaching algorithms, I use leading questions to make reasoning visible. These habits transfer to research and professional practice. Complex projects become more approachable when students see possible contributions and starting resources. I introduce resources rather than merely distributing them and avoid relying on AI-generated assignments or slides because errors can interrupt learning.</p>
+      <p>Behaviourist pressure to answer questions does not establish understanding, but being told to seek “easter eggs” can distract students and favour those already succeeding. I prefer purposeful, low-stakes problem solving, with discussion of what students found easy or difficult. Such follow-up gives practice meaning without relying on pop quizzes to motivate effort and prevents students from fearing stating anything but the perfect answer in front of everyone.</p>
+      <p>I would explain each assessment’s learning goals and provide repeated opportunities to demonstrate understanding. Practically, if a student’s attempt at task A is unsuccessful in week 1, we can establish learning by giving an assignment that tests tasks A and B in week 2 (directly compare the task As). Repeatable quizzes with randomly generated questions also facilitate such mastery learning, since rather than simply accepting that they missed some answers, the students will redo tasks and get feedback. Continued guidance encouraged deeper thought and showed how repeated opportunities can improve students’ work, which I experienced as a peer mentor when students had tasks requiring several revisions. I adjust teaching to students’ responses rather than proceed with unfamiliar concepts. Ongoing dialogue reveals what students can do independently and where they need support. Office hours provide sustained, qualitative insight into individual thinking, complementing anonymous feedback forms. Because evaluation conditions can influence responses, these conversations can reveal difficulties that formal surveys miss.</p>
+      <p>I use the Henri-Frédéric Amiel quote on my résumé—“to know how to suggest is the art of teaching”—since this encapsulates how guidance and exploration builds the synapses. Since a tutorial is essentially a “small class” environment (depending on table arrangement) I come around to see how people are doing. Individual tutoring and office hours allow the instructor (the More Knowledgeable Other or MKO), to help students actively build connections with tailored support; my diverse tutoring experience would be crucial for office hours, which are a kind of mini-tutor session.</p>
+      <p>Projects using real data, potentially producing publishable work, can give students a purpose beyond the demotivating, futile, “only-for-a-mark” nature of most schoolwork and let them experience contributing to their discipline and community. Real examples also allow the teaching of ethical data acquisition, integrating responsible practice directly into computer science activities.</p>
+      <p>There is a complaint among CS graduates that their degree did not teach them to code; they learned much more from side projects and internships. Ergo, if there is solid rapport among students, a flipped classroom community can permit the hands-on learning that teaches code. Connecting material to current work and employment interests also sustains engagement for students and instructors, giving purpose to regular updates of slides and other materials. For content to enter long-term memory, it is essential that formulas or code snippets are presented with motivating examples and in-depth breakdowns of each step’s purpose to cement understanding. Animations created with tools such as Claude and Manim can reveal processes, provided that shared files preserve the animation and include clear captions (for accessibility and later study), since I believe that a slide deck should be its own study notes. Pairing code with a familiar non-code analogue helps students build connections. During lectures, demonstrations on a whiteboard or in my IDE let students follow a process and see correct and incorrect results, including common errors and their effects on output, which makes debugging visible and gives students a basis for diagnosing problems.</p>
+      <p>Every professor should incorporate, and better yet contribute, to pedagogy. Responses to AI use, such as oral examinations, must account for accessibility. For implementation and testing, I prioritize accessible code entry and appropriate time allowances despite the difficulty of identifying generated code since written reflections do not teach the coding skill. Repeated, low-stakes coding without AI can help students develop and demonstrate understanding while informing AI’s place in computer science education. Research demands can compete with attention to teaching, if we view our own teaching as a fulfilling opportunity to research what works for our students.</p>
+    </section>
+    <section aria-labelledby="certificates">
+      <h2 id="certificates"><span>02</span>Professional Development</h2>
 
-			<section class="abstract" aria-labelledby="abstract-title">
-				<h2 id="abstract-title">Abstract</h2>
-				<p>
-					This page is a small preview of a document-style website. It uses
-					semantic HTML and LaTeX.css to give future research, teaching, and
-					writing a quiet place to take shape.
-				</p>
-			</section>
+      <section aria-labelledby="cp9101">
+        <h3 id="cp9101">CP9101</h3>
+        <p>I completed the CP9101 (Method of Instruction) course which has the following course description and received an A+ grade:</p>
+        <h4>CP9101 (Method of Instruction)</h4>
+        <p>Students will learn to select appropriate teaching methods; establish goals and performance objectives and construct lesson plans. Students will be shown classroom management and presentation techniques. In addition, students will be introduced to the principles of learning and instruction. Student will learn to formulate questions and employ good questioning technique. Each student will be given opportunities to prepare and present short lessons. Each student will be required to prepare and present at least two five minutes lessons based on computer science related topics. Student lessons will be evaluated by the student, class members and the instructor. 1 Credit.</p>
+        <figure><a class="plate" href="media/cp9101-01.png"><img loading="lazy" decoding="async" width="982" height="760" src="media/cp9101-01.png" alt="Transcript listing CP9101, Method of Instruction, in Fall 2026."></a><figcaption>Screenshot of my transcript.</figcaption></figure>
+      </section>
+      <section aria-labelledby="ta-orientation">
+        <h3 id="ta-orientation">TA/GA Orientation</h3>
+        <p>Prior to serving as a TA during my MSc and PhD degrees, I completed the TA/GA orientation training certificate.</p>
+        <figure><a class="plate" href="media/ta-orientation-01.png"><img loading="lazy" decoding="async" width="2048" height="1583" src="media/ta-orientation-01.png" alt="Toronto Metropolitan University TA/GA Orientation Training Certificate awarded to Christopher Indris."></a></figure>
+      </section>
+      <section aria-labelledby="mentoring">
+        <h3 id="mentoring">Tri-Mentoring Program</h3>
+        <p>I served as a mentor in the TMU Tri-Mentoring Program which, after the training and the mentoring program completion, awarded me this badge. I served in the GradMentors program, where a graduate student is paired with an undergraduate (prospective graduate) student.</p>
+        <p><a href="https://factory.cancred.ca/obv3/credentials/57c6925965609a3e56c5f0050cf10e6b12c5ca2e">View credential</a> &ensp; <a href="https://passport.cancred.ca/app/badge/info/45277">Badge details</a></p>
+        <figure><a class="plate" href="media/mentoring-01.png"><img loading="lazy" decoding="async" width="1080" height="1080" src="media/mentoring-01.png" alt="Peer Mentoring Program, Level 2 credential."></a></figure>
+      </section>
+    </section>
+    <section aria-labelledby="course-design">
+      <h2 id="course-design"><span>03</span>Course Design</h2>
+      <h3>Designing Lessons and Courses</h3>
+      <h4>Informative Assessment Questions</h4>
+      <p>For all manner of formative assessments within a  mastery learning framework–be they on a midterm, a quiz or in an active-learning classroom–it is ideal if the questions are designed so that (assuming honest effort, no guessing) each possible selected final answer maps to a unique series of (correct or incorrect) steps taken to complete the problem. This lets the instructor isolate <em>why</em> the wrong answer was selected.</p>
+      <div class="example"><p>Our question might be designed so that it has steps 1, 2 and 3.</p><p>If the student does step 1 wrong -&gt; they would get the result that corresponds to multiple-choice option A.</p><p>If the student does step 2 wrong -&gt; they would get the result that corresponds to multiple-choice option B.</p><p>If the student does step 3 wrong -&gt; they would get the result that corresponds to multiple-choice option C.</p><p>If the student does all correctly -&gt; they get the right answer (D).</p></div>
+      <p>An explicit example:</p>
+      <p>Question: for this conditional block, what is the final value of the numeric variable num?</p>
+      <ul>
+        <li>1 # this is correct</li>
+        <li>2 # if the student thinks we go to elif first</li>
+        <li>3 # if the student thinks we do if and then elif</li>
+        <li>0 # if the student thinks that neither of them would run</li>
+      </ul>
+      <pre><code>num = 0
+foo = 5
+if foo &lt;= 5:
+    num += 1
+elif foo &gt;= 5:
+    num += 2</code></pre>
+      <h3>Research-Backed In-Class Constraint Handling</h3>
+      <p>Here is a table of various constraints or challenges that may occur in a classroom, with theory-backed justification for how I would implement a fix.</p>
+      <div class="table-wrap cols-2" role="region" aria-label="Classroom constraints and responses" tabindex="0">
+      <table><caption>Classroom constraints and responses</caption>
+      <thead>
+        <tr>
+          <th scope="col"><p>Constraint</p></th>
+          <th scope="col"><p>Response (with theory justification)</p></th>
+        </tr>
+        </thead><tbody>
+        <tr>
+          <td><p>May have disruptive student(s)*</p></td>
+          <td><p>Kounin’s Model (related to Vygotsky’s social constructivism):</p><p>Address it early; the non-speaking professor can move in their direction.</p><p>“I just want to remind everyone to please focus on the activity, this is critical for your upcoming assessments”</p><p>A TA or non-speaking professor can move towards them, if possible</p><p>Use a short correction rather than a prolonged reprimand.</p><p>Use brief eye contact; tap on the edge of the student's desk</p><p>Handle substantial conversations and seating arrangements outside the lecture.</p><p>Use a relevant task while privately addressing the group</p><p>We would first use a calm, non-confrontational approach, such as moving closer to the student or briefly redirecting their attention to the activity. We would avoid publicly embarrassing them or interrupting the entire class.</p><p>If the behaviour continues, the instructor could speak privately with the student.</p><p>Theory: Self-Determination Theory (Deci &amp; Ryan)</p></td>
+        </tr>
+        <tr>
+          <td><p>One student constantly leaving or walking around*</p></td>
+          <td><p>We would avoid assuming that the student is disengaged since movement could reflect accessibility, health, or other personal needs. We would allow movement when it doesn’t disrupt learning and ensure the student can still participate in class activities.</p><p>Theory: Universal Design for Learning (CAST)</p></td>
+        </tr>
+        <tr>
+          <td><p>One student is always answering questions (know-it-all)*</p></td>
+          <td><p>We would acknowledge the student’s enthusiasm while ensuring everyone has an opportunity to participate. Before accepting verbal answers, we would ask all students to think independently and submit their responses through an online tool (Kahoot). We could then use (Think-Pair-Share) and invite different students to explain their reasoning.</p><p>Give them something more active to do</p><p>Theory: Formative Assessment (Black &amp; William)</p></td>
+        </tr>
+        <tr>
+          <td><p>All students are quiet and not participating (in the case where nobody answers the kahoot)*</p></td>
+          <td><p>We would avoid immediately calling on individual students, which may increase anxiety. Instead, we would begin with anonymous Kahoot responses, provide enough thinking time, and allow students to discuss their reasoning in pairs before inviting volunteers to share.</p><p>During the two minutes for the think-pair share, we will walk around also.<br>Encouragement is also good</p><p>We can run a second kahoot</p><p>Feel free to email me</p><p>One thing that Dr. R mentioned: we can do a check-in. However, our poll everywhere is kind of a check-in and it is engaging.</p><p>Theory: Think-Pair-Share (Lyman)</p></td>
+        </tr>
+        <tr>
+          <td><p>Students are talking among themselves</p></td>
+          <td><p>If they are talking among themselves, we can pivot to having a think-pair-share since they want to talk amongst themselves.</p><p>We could have a slide that is set up with a general guideline for think-pair-share with a placeholder for the question; Since Google Slides are editable, we can copy-and-paste the question in the slot</p></td>
+        </tr>
+        <tr>
+          <td><p>The lesson up until that point has taken longer than expected and we are running out of time</p></td>
+          <td><p>We could run through the most selected wrong answer</p><p>And then run through the correct answer.</p><p>We can mention that if we have enough time, we can do a think-pair share, otherwise, we can do it for homework.</p></td>
+        </tr>
+        <tr>
+          <td><p>Student asks a question we don’t know</p></td>
+          <td><p>We can be honest and talk through how we as the profs would do something if we don’t know it</p><p>This is slightly akin to Bandura’s Social Learning Theory (debunked) but also MKO (but in the context of how to solve a problem rather than the problem itself)</p></td>
+        </tr>
+        <tr>
+          <td><p>There is an error in the slides or in the question</p></td>
+          <td><p>Acknowledge it and take the time for a teacher-led discussion on this.</p><p>We can edit it (we are using Google Slides and so we can edit it live) and talk about it as a group.</p></td>
+        </tr>
+        <tr>
+          <td><p>Somebody says something controversial or upsetting</p></td>
+          <td><p>Go through the following series of statements (this is from the Peer Support training I did with AAS):</p><p>“I noticed…” notice the shift in the mood</p><p>“I …” this helps you bring it to yourself.</p><p>“I’m wondering…” this brings it back to the group</p></td>
+        </tr>
+        <tr>
+          <td><p>Accessibility Needs and/or can’t see the slides</p></td>
+          <td><p>We can say that the slides are on D2L; this is for participation anyway</p></td>
+        </tr>
+        <tr>
+          <td><p>Tech goes down</p></td>
+          <td><p>We do a think-pair share, but with markers; we can narrate while we go through it.</p><p>Chris can bring extra markers.</p></td>
+        </tr>
+        <tr>
+          <td><p>Students have questions but are shy</p></td>
+          <td><p>Use a calm demeanour</p><p>Tell the students that they can email you quickly; as questions come in you can answer them</p></td>
+        </tr>
+        <tr>
+          <td><p>Students are copying off of each other during the independent work</p></td>
+          <td><p>Remind them not to do it, and that it is not for marks</p><p>If it continues, we can pivot to a think-pair-share</p></td>
+        </tr>
+      </tbody></table></div>
+      <section aria-labelledby="cs1xx">
+        <h3 id="cs1xx">CS1xx: Introduction to Multimedia Computation</h3>
+        <p><strong>Department of Computer Science, Faculty of Science</strong></p>
+        <p><strong>Course Outline (F2026)   </strong><strong>CS1xx  :  Introduction to Multimedia Computation </strong></p>
+        <h4>Course Administration</h4>
+        <p><strong>Instructor</strong>:  &lt;professor&gt;, &lt;professor.office&gt;, &lt;professor.email&gt;</p>
+        <p><strong>Teaching Assistant(s):</strong> &lt;TA&gt;, &lt;TA.email&gt;</p>
+        <p><strong>Office Hours:</strong> Thursdays 2-3:30 pm in &lt;professor.office&gt; or on Zoom &lt;zoom link here&gt;</p>
+        <p><strong>Course Organization:</strong> 3h lecture + 2h lab per week, 12 weeks.</p>
+        <p><strong>Calendar Description</strong>: Introduction to computing and programming. This course introduces the student to computers and how to solve problems by developing algorithms and writing programs. The programming language is Python, and the problems are taken from the domain of multimedia.</p>
+        <p><strong>Prerequisites:</strong> None</p>
+        <p><strong>Antirequisites:</strong> CS1</p>
+        <h4>Reference Texts</h4>
+        <ul>
+          <li>“Introduction to Computing and Programming in Python”, by Mark J. Guzdial; Barbara Ericson, Pearson; 4th edition (2015) ISBN: 978-0134025544 (Print, cost $258.29); ISBN for the digital option: – 9780134026329, (180 day subscription costs $57.99 from <a href="https://www.pearson.com/en-ca/subject-catalog/p/introduction-to-computing-and-programming-in-python/P200000003281/9780134026329">Pearson</a>). (We will be following examples and concepts from this text, but using Python3, whereas unfortunately the text is written for Python2).</li>
+          <li>Introduction to Computation and Programming using Python, with Application  to Understanding Data, Second or Third Edition, by John Guttag,  The MIT Press.  Digital version is free at: <a href="https://ia802307.us.archive.org/13/items/gate-2020-computer-science-and-technology-by-disha-experts/Introduction%20to%20Computation%20and%20Programming%20Using%20Python.pdf">Internet Archive</a>.  Print version from MIT Press, Third Edition $75.00.</li>
+        </ul>
+        <h4>Learning Objectives (Indicators)</h4>
+        <p>At the end of the course, a successful student will be able to:</p>
+        <ul>
+          <li>Trace a short algorithm for a search, sort or calculation and explain its result on a given input.</li>
+          <li>Design and implement a Python 3 algorithm for a multimedia task. Test it on an ordinary input and a boundary case.</li>
+          <li>Use variables, input, conditions, loops, functions, methods and built-in data types to process text and images. Trace the calls and base case of a simple recursive function.</li>
+          <li>Compare the work done by two algorithms as input size grows and justify a basic Big-O bound.</li>
+        </ul>
+        <h4>Course Evaluation</h4>
+        <div class="table-wrap cols-2" role="region" aria-label="Assessment weights" tabindex="0">
+        <table><caption>Assessment weights</caption>
+        <thead>
+          <tr>
+            <th scope="col"><p>Assessment</p></th>
+            <th scope="col"><p>Weight</p></th>
+          </tr>
+          </thead><tbody>
+          <tr>
+            <td><p>Weekly Quizzes (lecture) – 10x</p></td>
+            <td><p>10%</p></td>
+          </tr>
+          <tr>
+            <td><p>Weekly Labs (tutorial, with the reflection due at 11:59pm on D2L on the day of the tutorial) – 8x</p></td>
+            <td><p>15% (best 7 of 8)</p></td>
+          </tr>
+          <tr>
+            <td><p>Midterm Exams – 2x</p></td>
+            <td><p>30% (best 1 of 2)</p></td>
+          </tr>
+          <tr>
+            <td><p>Final Exam</p></td>
+            <td><p>45%</p></td>
+          </tr>
+          <tr>
+            <td><p>TOTAL</p></td>
+            <td><p>100%</p></td>
+          </tr>
+        </tbody></table></div>
+        <p><strong>Midterm</strong> <strong>tests</strong>: During the lab, October 22 and November 19.  <em>To provide flexibility and reduce academic anxiety, your final grade for this component will be the highest score achieved between the two tests (e.g., if you score 90% on Test 1 and 60% on Test 2, your mark for this 30% component will be 90%).  Because this grading scheme has a built-in buffer to accommodate an unexpected absence, </em><strong><em>no single-test makeups will be offered.  </em></strong><em>The Practicum Tests are 60-minutes long. Washroom breaks are not allowed during Practicum Tests. Students with documented medical conditions or accommodation plans requiring washroom access during examinations must ensure their accommodation is registered through Academic Accommodation Support (AAS) prior to the assessment date so appropriate arrangements can be made. </em></p>
+        <p>After the October 22 test, we will work through a common error in the next lecture. You will trace the code, explain where the result first differs from your prediction and try a new example. The next lab or quiz will revisit the same skill before the November 19 test.</p><p><strong>ACR</strong>: Because the above grading scheme for Practicum Tests features a built-in buffer to accommodate an unexpected absence, separate makeup tests will not be scheduled for a single missed test. If you miss one test and submit a verified Academic Consideration Request (ACR), your "Alternate Arrangement" under Policy 167 will be the automatic reweighting of this component entirely to your other test. In the exceptional and rare circumstance that a student has verified, documented ACRs covering BOTH test dates:  due to TMU restrictions regarding the "no-examination week" at the end of the term and the subsequent final exam period, a makeup test for both missed assessments cannot be accommodated in the Fall term. Instead, the student will be assigned a temporary grade of INC (Incomplete) in December. The makeup test will be scheduled during the first week of the Winter semester.</p>
+        <p><strong>Final</strong> <strong>exam</strong> is during exam period and is comprehensive.  The tests and exams are closed book and typically include multiple-choice, short-answer and programming questions.  In the circumstance that a student has verified, documented ACR covering the test date:  The student will be assigned a temporary grade of INC (Incomplete) in December. The makeup exam will be scheduled during the first week of the Winter semester.  <strong><em>Please Note</em></strong><em>: An INC grade does not satisfy course prerequisite requirements. Receiving an INC may cause the university system to automatically drop you from Winter courses that require this course as a prerequisite. </em></p>
+        <p><strong>Weekly lectures/quizzes</strong>: In lectures you will predict what a short Python program does, discuss your reasoning with a partner and run the code to check it. Each week’s online quiz includes an earlier skill alongside the current topic. Review the answer explanations after the quiz closes and retry the example that gave you trouble.</p>
+        <p><strong>Labs: building an image-effects toolkit</strong>. Across eight graded labs, you will build a small Python program that captions images, changes colours and applies an effect to a selected region. Each checkpoint includes starter code and sample data so you can participate even if you missed an earlier lab; each lab will focus on a separate, semi-self-contained feature and so with the starter code and sample data missing a lab does not harm your ability to do the subsequent labs. The TA will walk around during the lab and answer individual questions. In addition, the TA will come around providing test cases to see your code running. The TA will come around to you multiple times, within the lab; hence, your code does not need to work the first time for you to get the point for the working code and the test case. The written reflection where you will explain your code will be due each night at 11:59pm on D2L after the lab.</p>
+        <p><strong>Lab Format:</strong> For a particular lab’s task, you first begin individually, where you will write and run a short program without generative AI and then show the TA your attempt. The TA will present a class poll (a Kahoot or similar) where you will be asked to submit a multiple-choice answer to a question about the content of your work for the day. You earn completion credit for the attempt.</p>
+        <p>Next, traces will be compared with a partner in the lab. The TA will fully explain how to solve the multiple-choice problem and may propose a short follow-up activity which will contribute to your lab.</p>
+        <p><strong>Lab Grading:</strong> Each lab is worth four points: one point for showing your individual diagnostic attempt (the aforementioned multiple-choice); one for a feature that works on the specified input (the TA may come around to suggest an input); one for comparing a test result with your prediction (the TA will come around a second time for this); and one for explaining how your code produces the result (done verbally or similar with your TA). Your best seven of eight lab scores count equally toward the 15% lab grade. There are no makeup labs.</p>
+        <h4>Course Schedule</h4>
+        <div class="table-wrap cols-4" role="region" aria-label="Weekly course schedule" tabindex="0">
+        <table><caption>Weekly course schedule</caption>
+        <thead>
+          <tr>
+            <th scope="col"><p>Week #</p></th>
+            <th scope="col"><p>Book Chapters (Guzdial)</p></th>
+            <th scope="col"><p>Topic(s)</p></th>
+            <th scope="col"><p>Assessments</p></th>
+          </tr>
+          </thead><tbody>
+          <tr>
+            <td><p>Wk. 1 (09/07)</p></td>
+            <td><p>1</p></td>
+            <td><p>Introduction to Computer Science, Course Outline, Media Computation</p></td>
+            <td><p>-</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 2 (09/14)</p></td>
+            <td><p>2</p></td>
+            <td><p>Introduction to programming in Python</p></td>
+            <td><p>(active learning activities will be done in class and lecture, but not for marks)</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 3 (09/21)</p></td>
+            <td><p>3</p></td>
+            <td><p>Strings and type conversion. Format a caption from user input.</p></td>
+            <td><p>Lab 1 <br>Quiz 1</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 4 (09/28)</p></td>
+            <td><p>4</p></td>
+            <td><p>Pixel loops. Change one colour channel and check selected pixel values.</p></td>
+            <td><p>Lab 2</p><p>Quiz 2</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 5 (10/05)</p></td>
+            <td><p>4</p></td>
+            <td><p>Functions. Package the colour effect as a reusable function.</p></td>
+            <td><p>Lab 3<br>Quiz 3</p></td>
+          </tr>
+          <tr>
+            <td><p>(10/12)</p></td>
+            <td><p>-</p></td>
+            <td><p>(Study Week)</p></td>
+            <td><p>-</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 6 (10/19)</p></td>
+            <td><p>5</p></td>
+            <td><p>Selection and search. Test a threshold filter on a value equal to the threshold.</p></td>
+            <td><p>Lab 4<br>Quiz 4<br>Midterm 1 (10/22)</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 7 (10/26)</p></td>
+            <td><p>6</p></td>
+            <td><p>Pixel coordinates, nested loops and debugging. Limit an effect to a region and trace the first and last pixels visited.</p></td>
+            <td><p>Lab 5 (focus on common midterm 1 errors)<br>Quiz 5 (focus on common midterm 1 errors)</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 8 (11/02)</p></td>
+            <td><p>6</p></td>
+            <td><p>Pixel coordinates, nested loops and debugging. Limit an effect to a region and trace the first and last pixels visited.</p></td>
+            <td><p>Lab 6<br>Quiz 6</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 9 (11/09)</p></td>
+            <td><p>-</p></td>
+            <td><p>Dictionaries, tuples and mapping. Store named effect presets.</p></td>
+            <td><p>Lab 7<br>Quiz 7</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 10 (11/16)</p></td>
+            <td><p>-</p></td>
+            <td><p>Two-dimensional arrays. Test the toolkit on a fresh image and explain one boundary case.</p></td>
+            <td><p>Lab 8<br>Quiz 8<br>Midterm 2 (11/19)</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 11 (11/23)</p></td>
+            <td><p>15</p></td>
+            <td><p>Sorting, recursion and Big-O. Trace a small recursive example and compare how work grows with input size.</p></td>
+            <td><p>Quiz 9</p></td>
+          </tr>
+          <tr>
+            <td><p>Wk. 12 (11/30)</p></td>
+            <td><p>17</p></td>
+            <td><p>Introduction to Object-Oriented Programming (turtle example, classes, objects, subclasses)</p></td>
+            <td><p>Quiz 10</p></td>
+          </tr>
+        </tbody></table></div>
+        <hr>
+        <h4>University Policies &amp; Important Information</h4>
+        <p>Students are reminded that they are required to adhere to all relevant university policies found in their online course shell in D2L and/or on the Senate website <a href="https://www.torontomu.ca/senate/policies">https://www.torontomu.ca/senate/policies</a></p>
+        <h4>Important Resources Available at Toronto Metropolitan University</h4>
+        <p>The Library <a href="https://library.torontomu.ca/">https://library.torontomu.ca/</a> provides research workshops <a href="https://library.torontomu.ca/workshops/">https://library.torontomu.ca/workshops/</a> and individual assistance. If the University is open, there is a Research Help desk on the second floor of the library, or students can use the Library's virtual research help service <a href="https://library.torontomu.ca/ask/">https://library.torontomu.ca/ask/</a> to speak with a librarian.</p>
+        <p><a href="https://www.torontomu.ca/student-life-and-learning/learning-support">Student Life and Learning Support</a> offers group-based and individual help with writing, math, study skills, and transition support, as well as <a href="http://torontomu.ca/student-life-and-learning/learning-support/resources/">resources and checklists to support students</a> as online learners.</p>
+        <p>You can submit an <a href="https://prod.apps.ccs.torontomu.ca/senateapps/acadconsform">Academic Consideration Request</a> when an extenuating circumstance has occurred that has significantly impacted your ability to fulfill an academic requirement. You may always visit the <a href="https://www.torontomu.ca/senate/">Senate website</a> and select the blue radio button on the top right hand side entitled: Academic Consideration Request (ACR) to submit this request.</p>
+        <p>For Extenuating Circumstances, Policy 167: Academic Consideration allows for a once per semester ACR request without supporting documentation if the absence is less than 3 days in duration and is not for a final exam/final assessment. Absences more than 3 days in duration and those that involve a final exam/final assessment, require documentation. Students must notify their instructor once a request for academic consideration is submitted. See <a href="https://www.torontomu.ca/senate/policies/academic-consideration-policy-167/">Senate Policy 167: Academic Consideration</a>.</p>
+        <p>If taking a remote course, familiarize yourself with the tools you will need to use for remote learning. The <a href="https://www.torontomu.ca/centre-for-excellence-in-learning-and-teaching/learning-guide/">Remote Learning Guide</a> for students includes guides to completing quizzes or exams in D2L Brightspace, with or without <a href="https://www.torontomu.ca/courses/students/tutorials/quizzes-respondus/">Respondus LockDown Browser and Monito</a>r, using D2L Brightspace, joining online meetings or lectures, and collaborating with the Google Suite.</p>
+        <p>Information on Copyright for <a href="https://library.torontomu.ca/copyright/faculty/copyright-faqs/my-teaching-materials-have-been-posted-online/">Faculty</a> and <a href="https://library.torontomu.ca/copyright/copyright-for-students/students-course-sharing-websites-and-file-sharing/">students</a>.</p>
+        <h4>Accessibility and Support</h4>
+        <p>We are committed to making this course accessible to students with disabilities.   Students should inform the instructor if they discover an accessibility barrier with any course materials or technologies.</p>
+        <h4>Academic Accommodation Support</h4>
+        <p>Academic Accommodation Support (AAS) is the university's disability services office. AAS works directly with incoming and returning students looking for help with their academic accommodations. AAS works with any student who requires academic accommodation regardless of program or course load.</p>
+        <p>Learn more about <a href="https://www.torontomu.ca/content/ryerson/accommodations/about/">Academic Accommodation Support</a>.</p>
+        <p>Learn <a href="https://www.torontomu.ca/accommodations/registration/">how to register with AAS</a>.</p>
+        <p>Academic Accommodations (for students with disabilities) and Academic Consideration (for students faced with extenuating circumstances that can include short-term health issues) are governed by two different university policies. Learn more about <a href="https://www.torontomu.ca/accommodations/manage/aas_vs_acr/">Academic Accommodations versus Academic Consideration</a> and how to access each.</p>
+        <h4>Wellbeing Support</h4>
+        <p>At Toronto Metropolitan University, we recognize that things can come up throughout the term that may interfere with a student’s ability to succeed in their coursework. These circumstances are outside of one’s control and can have a serious impact on physical and mental well-being. Seeking help can be a challenge, especially in those times of crisis.</p>
+        <p>If you are experiencing a mental health crisis, please call 911 and go to the nearest hospital emergency room. You can also access these outside resources at anytime:</p>
+        <p>Distress Line:24/7 line for if you are in crisis, feeling suicidal or in need of emotional support (phone: 416-408-4357)</p>
+        <p>Good2Talk: 24/7-hour line for postsecondary students (phone: 1-866-925-5454)</p>
+        <p>Keep.meSAFE: 24/7 access to confidential support through counsellors via <a href="https://myssp.app/ca/home">My SSP app </a>or 1-844-451-9700</p>
+        <p>If non-crisis support is needed, you can access these campus resources:</p>
+        <p>Centre for Student Development and Counselling: 416-979-5195 or email csdc@torontomu.ca</p>
+        <p>Consent Comes First - Office of Sexual Violence Support and Education: 416-919-5000 ext 3596 or email osvse@torontomu.ca</p>
+        <p>Medical Centre: call (416) 979-5070 to book an appointment</p>
+        <p>We encourage all Toronto Metropolitan University community members to access available resources to ensure support is reachable.</p>
+        <p>You can find more resources available through the <a href="https://www.torontomu.ca/mental-health-wellbeing/">Toronto Metropolitan University Mental Health and Wellbeing</a> website.</p>
+      </section>
+    </section>
+    <section aria-labelledby="assignment-design">
+      <h2 id="assignment-design"><span>04</span>Assignment Design</h2>
 
-			<nav aria-label="Contents">
-				<h2>Contents</h2>
-				<ol>
-					<li><a href="#purpose">Purpose</a></li>
-					<li><a href="#specimen">A typeset specimen</a></li>
-					<li><a href="#next">What comes next</a></li>
-				</ol>
-			</nav>
+      <section aria-labelledby="cs1-project">
+        <h3 id="cs1-project">Project: Campus Study Session Planner | CS1 (Computer Science I)</h3>
+        <h4>Learning Goals</h4>
+        <ul>
+          <li>Convert text instructions to code</li>
+          <li>Comment and understand your code</li>
+          <li>Test and analyze your code</li>
+          <li>Explain what your code does and its appropriateness</li>
+        </ul>
+        <h4>Sequence of Tasks + Rubric</h4>
+        <div class="table-wrap cols-3" role="region" aria-label="Project tasks and grading rubric" tabindex="0">
+        <table><caption>Project tasks and grading rubric</caption>
+        <thead>
+          <tr>
+            <th scope="col"><p><strong>Task</strong></p></th>
+            <th scope="col"><p><strong>Description</strong></p></th>
+            <th scope="col"><p><strong>Points</strong></p></th>
+          </tr>
+          </thead><tbody>
+          <tr>
+            <td><p>Think-Pair-Share</p></td>
+            <td><p>Small practice questions will be given in class.</p></td>
+            <td><p>-</p></td>
+          </tr>
+          <tr>
+            <td><p>Take-up</p></td>
+            <td><p>I will teach based on how everyone feels after the think-pair-share</p></td>
+            <td><p>-</p></td>
+          </tr>
+          <tr>
+            <td><p>Classroom Component</p></td>
+            <td><p><strong>Graded for effort only;</strong> please put away all electronic devices and do the tasks I will show in class; we will take it up as a class, after that please upload a photo of your work to D2L and feel free to keep your answers and your notes/corrections about your answers</p></td>
+            <td><p>10</p></td>
+          </tr>
+          <tr>
+            <td><p>Homework Component <br>(code)</p></td>
+            <td><p>Does your code work?</p><p>Further mark breakdown:</p><p>Input validation: 7</p><p>Consistent policy and ordering: 6</p><p>Accept or skip logic and budget updates: 12</p><p>Complete and accurate output including empty results and edge cases: 10</p></td>
+            <td><p>35</p></td>
+          </tr>
+          <tr>
+            <td><p>Homework Component <br>(design + comments)</p></td>
+            <td><p>Is your code neat and well documented?</p><p>Further mark breakdown:</p><p>Overall neatness/organization: 10</p><p>Code comments: 5</p></td>
+            <td><p>15</p></td>
+          </tr>
+          <tr>
+            <td><p>Homework Component <br>(testing)</p></td>
+            <td><p>Write code to test your program with different test cases (at least 5), and provide short explanations as to why you chose them.</p><p>Further mark breakdown:</p><p>The tests themselves: 10</p><p>Brief explanation: 10</p></td>
+            <td><p>20</p></td>
+          </tr>
+          <tr>
+            <td><p>Homework Component <br>(reflection)</p></td>
+            <td><p>At the top of your study_planner.py, write 500-700 words explaining in detail what the code does and why you made the decisions you did. Refer to specific examples we’ve done in class!</p></td>
+            <td><p>20</p></td>
+          </tr>
+        </tbody></table></div>
+        <h4>Homework Component</h4>
+        <p>Create a complete Python program named study_planner.py for a student planning one study session. Choose a realistic study context, such as a programming lab or revision session. No starter functions or fill-in-the-blank template are supplied.</p>
+        <h4>Homework Component (example)</h4>
+        <p>Your planner might contain a predefined list of study tasks (at least 6) and their suggested default durations for a day: review lecture notes (20 minutes), practice loops (35 minutes), trace functions (15 minutes). Your planner might prompt the user for how many minutes they have in total and adjust the allotted times accordingly (you can’t spend 35 minutes on loop practice if you only have 30 minutes today!).</p>
+        <p>You would also want to check for invalid times (you can’t study for -2 minutes today…). Reject non-integer, zero, and negative inputs with a clear error message. These are good things you might want to test for.</p>
+        <p>Display accepted tasks with durations, skipped tasks, total used minutes and unused minutes. Remember, this design is up to your discretion!</p>
+        <p>Your planner should be implemented using lists, variables, loops, conditionals and a few functions.</p>
+        <p>The user will use the planner entirely in the console; there is no need for a calendar, graphical interface or database.</p>
+        <p>The learning task is to maintain and update the remaining time correctly, explain the selection rule, and test edge cases.</p>
+        <p>Have fun, and remember, help is only an email away ☺</p>
+        <h4>Thought Process</h4>
+        <p>Let us examine why students cheat on assignments, using AI or otherwise. Fear of negative evaluation (FNE) (Downing et al., 2020), whereby the student is afraid of the consequences of a low grade on their future opportunities. Through scaffolding, the mental block of grade obsession can be overcome; the grades themselves may hinder learning (Knesek, 2022; Walls, 2017). FNE is downstream of another motivation for cheating, namely the cognitive overload occurring when the given task is too difficult relative to 1) the student’s zone of achieved development (ZAD) (L. Vygotsky &amp; others, 2011) and 2) the time allotted for the task. The LLM can produce output that seems plausibly correct at rapid speeds. I propose that assignments in this era should not be a given as a static document with questions, but rather be multi-part and spread across media, which forces a “slow-learning approach”. This counters the fact that, in the AI era, the LLM can “one-shot” an assignment by producing it instantaneously.</p>
+        <p>An AI-era assignment could thus be structured as mastery learning (Bloom, 1968), so that the student can try, fail and learn in a setting that does not feel antagonistic. For example, there should be an initial think-pair-share where the share part is sharing what students found easy or difficult (and surveying the class through raised hands to see if they agree); this is in line with using a brief diagnostic check (Guskey, 2010). The instructor must ensure that, based on the class’s responses about what they find easy and difficult, the unclear concepts are directly taught (a period for questions that is focused on the particular topic is also a good option). Here, the professor serves as the more knowledgeable other (MKO) (L. S. Vygotsky, 1980), and must adjust the lesson to fall into the majority of zones of proximal development (ZPDs) (L. Vygotsky &amp; others, 2011). Then, there should be a component at the beginning which is done in the classroom (and students are asked to put away their devices) that is only graded for effort; this is where the student learns without AI, without fear of negative evaluation. As this is handed in, this could be used to inspect the students’ baseline abilities without AI. This is thus the new ZAD (L. Vygotsky &amp; others, 2011). We want this to be mastery learning and thus we must “grade and return” the work, but this is infeasible as it makes the assignment timeline too long. Hence, the professor should immediately follow up the assessment with going through a few possible correct answers, explain why they are correct, and encourage the students to compare their work to the provided answers (a soft example of “self-grading”). We want both the student to be able to keep their finished work but also have them turn it in to be given a grade for effort; hence, the solution is to let the students photograph their work and then upload it to the online classroom. Grading this is quick and easy for the course staff due to the “grading-for-effort” nature. Finally comes the main part of the assignment, which will look somewhat more traditional; a larger, take-home micro-project. The code to be written will be open-ended rather than fill-in-the-blank style since the latter is trivial to solve by an LLM and also reduces the variance of possible submitted answers. The assignment will ask the student to produce the code in full, provide comments and, critically, at the top of the code file provide a long-answer response explaining how the code works. This is critical on a few fronts. For one, the student will feel more comfortable if they know that some marks will be given for their written responses rather than everything hinging on their code. Assuming the assessment is written honestly, the student will learn both how to read code and also how to analyze their work; analysis of appropriateness is one of the higher stages of Bloom’s Taxonomy (Bloom &amp; others, 1956). In addition, it is easier to discern whether long-answer text was AI-generated versus trying to discern if code or short comments was AI-generated.</p>
+        <p>To extend this, AI has been explored as something to embrace on assignments, including as a potential MKO (Akinwumi et al., 2026). Existing tools such as Goblins (Alam, Anika et al., 2026), Aristotle (PR Newswire, 2026) and Studdy (<em>Studdy: An AI Tutor That Helps You Study | Y Combinator</em>, 2023) use AI as a private tutor for problem sets since AI can provide more flexible feedback than what could be provided by simply calculating a final score, though I am not aware of any peer-reviewed study comparing them. This could be used optionally at the early stage of this mastery learning portions, particularly for large classes where it would be difficult to get a precise view of every student’s mastery level. However, questions remain about the reliability of AI grading (Governors State University &amp; Ferran, 2025), and thus we consider this inclusion with caution.</p>
+        <h4>Works Cited</h4>
+        <p class="citation">Akinwumi, P. O., Qian, M., Akande, I. O., &amp; Babatope, O. A. (2026). Artificial intelligence as the More Knowledgeable Other (MKO) 2.0: Metadata-driven adaptive scaffolding for narrative comprehension. <em>Frontiers in Artificial Intelligence</em>, <em>9</em>, 1933178. <a href="https://doi.org/10.3389/frai.2026.1933178">https://doi.org/10.3389/frai.2026.1933178</a></p>
+        <p class="citation">Alam, Anika, Dominguez-Mel, Nicolas, &amp; Liu, Jing. (2026). <em>Teacher-Mediated Multimodal Platform and Math Achievement: Evidence from Goblin’s Yearlong District Implementation</em>. <a href="https://doi.org/10.26300/VCDH-YC23">https://doi.org/10.26300/VCDH-YC23</a></p>
+        <p class="citation">Bloom, B. S. (1968). Learning for mastery. Instruction and curriculum. Regional education laboratory for the carolinas and virginia, topical papers and reprints, number 1. <em>Evaluation Comment</em>, <em>1</em>(2), n2.</p>
+        <p class="citation">Bloom, B. S. &amp; others. (1956). Taxonomy of. <em>Educational Objectives</em>, <em>250</em>(2025), 3.</p>
+        <p class="citation">Downing, V. R., Cooper, K. M., Cala, J. M., Gin, L. E., &amp; Brownell, S. E. (2020). Fear of Negative Evaluation and Student Anxiety in Community College Active-Learning Science Courses. <em>CBE—Life Sciences Education</em>, <em>19</em>(2), ar20. <a href="https://doi.org/10.1187/cbe.19-09-0186">https://doi.org/10.1187/cbe.19-09-0186</a></p>
+        <p class="citation">Governors State University, &amp; Ferran, C. (2025). An Exploratory Study of Generative AI Reliability in Grading Academic Assignment. <em>Revista Latinoamericana Y Del Caribe De La Associacion De Sistemas De Informacion</em>, <em>17</em>(1), 1–24. <a href="https://doi.org/10.17705/1relc.00100">https://doi.org/10.17705/1relc.00100</a></p>
+        <p class="citation">Guskey, T. R. (2010). Lessons of mastery learning. <em>Educational Leadership</em>, <em>68</em>(2), 52–57.</p>
+        <p class="citation">Knesek, G. (2022, April). <em>Why Focusing on Grades Is a Barrier to Learning | Harvard Business Impact Education</em>. <a href="https://hbsp.harvard.edu/inspiring-minds/why-focusing-on-grades-is-a-barrier-to-learning">https://hbsp.harvard.edu/inspiring-minds/why-focusing-on-grades-is-a-barrier-to-learning</a></p>
+        <p class="citation">PR Newswire. (2026, September 16). <em>Aristotle Secures $5M to Replace the Chatbot with High-Dosage AI Tutoring for Students</em>. <a href="https://finance.yahoo.com/technology/ai/articles/aristotle-secures-5m-replace-chatbot-170000227.html?guccounter=1">https://finance.yahoo.com/technology/ai/articles/aristotle-secures-5m-replace-chatbot-170000227.html?guccounter=1</a></p>
+        <p class="citation"><em>Studdy: An AI tutor that helps you study | Y Combinator</em>. (2023). YCombinator. <a href="https://www.ycombinator.com/companies/studdy">https://www.ycombinator.com/companies/studdy</a></p>
+        <p class="citation">Vygotsky, L. &amp; others. (2011). <em>Interaction between learning and development</em>. Linköpings universitet, Linköping, Sweden.</p>
+        <p class="citation">Vygotsky, L. S. (1980). <em>Mind in Society: Development of Higher Psychological Processes</em> (M. Cole, V. Jolm-Steiner, S. Scribner, &amp; E. Souberman, Eds.). Harvard University Press. <a href="https://doi.org/10.2307/j.ctvjf9vz4">https://doi.org/10.2307/j.ctvjf9vz4</a></p>
+        <p class="citation">Walls, A. (2017, December 19). <em>Forget Making the Grade – Visible Pedagogy</em>. <a href="https://vp.commons.gc.cuny.edu/2017/12/19/forget-making-the-grade/">https://vp.commons.gc.cuny.edu/2017/12/19/forget-making-the-grade/</a></p>
+      </section>
+    </section>
+    <section aria-labelledby="teaching-experience">
+      <h2 id="teaching-experience"><span>05</span>Teaching Experience</h2>
+      <p>Since receiving my <a href="#ta-orientation">TA certificate</a> I have TAed for 3 different courses and invigilated for 15+ examinations.</p>
+      <div class="table-wrap cols-6" role="region" aria-label="Teaching assignments" tabindex="0">
+      <table><caption>Teaching assignments</caption>
+      <thead>
+        <tr>
+          <th scope="col"><p>Course Code</p></th>
+          <th scope="col"><p>Course Name</p></th>
+          <th scope="col"><p>Typical Student Profile</p></th>
+          <th scope="col"><p>Approx. total students</p></th>
+          <th scope="col"><p>Tutorial Structure</p></th>
+          <th scope="col"><p>Course details</p></th>
+        </tr>
+        </thead><tbody>
+        <tr>
+          <td><a href="#cps843"><strong>CPS843/CP8307</strong></a></td>
+          <td><p>Intro. to Computer Vision</p></td>
+          <td><p>4th year BSc CS, Graduate CS</p></td>
+          <td><p>80</p></td>
+          <td><p>Online</p></td>
+          <td><a href="#cps843-goals">Learning goals</a></td>
+        </tr>
+        <tr>
+          <td><a href="#cps621"><strong>CPS621</strong></a></td>
+          <td><p>Intro. to Multimedia Systems</p></td>
+          <td><p>3rd year BSc CS</p></td>
+          <td><p>160</p></td>
+          <td><p>CS Lab</p></td>
+          <td><a href="#cps621-goals">Learning goals</a></td>
+        </tr>
+        <tr>
+          <td><a href="#cps118"><strong>CPS118</strong></a></td>
+          <td><p>Intro. Programming for Scientists</p></td>
+          <td><p>1st year, any program</p></td>
+          <td><p>125</p></td>
+          <td><p>CS Lab</p></td>
+          <td><a href="#cps118-goals">Learning goals</a></td>
+        </tr>
+      </tbody></table></div>
+      <section aria-labelledby="cps118">
+        <h3 id="cps118">CPS118 · Introductory Programming for Scientists</h3>
+        <h4>Explanation</h4>
+        <ul>
+          <li>I worked with 2 other TAs, and 2 professors, to develop, tailor and refine the slides; using LaTeX Beamer is useful for a convenient refined appearance.</li>
+        </ul>
+        <h4 id="cps118-goals">Learning Goals</h4>
+        <ul>
+          <li>Understand what is Computer Science as part of the modern sciences.</li>
+          <li>Use the basic and advanced functionalities of the MATLAB software.</li>
+          <li>Create algorithms to solve scientific problems.</li>
+          <li>Write programs in the MATLAB scripting language to solve simple and complex scientific and mathematical problems.</li>
+          <li>Use MATLAB to create plots in two and three dimensions to illustrate relationships between experimental data sets.</li>
+          <li>Write a complete scientific report with computations and graphics created with MATLAB.</li>
+          <li>Compare MATLAB with another popular scientific programming language (Python).</li>
+        </ul>
+        <h4>Teaching Material Examples</h4>
+        <figure><a class="plate" href="media/cps118-01.png"><img loading="lazy" decoding="async" width="1511" height="1133" src="media/cps118-01.png" alt="FizzBuzz counterexample. Checking divisibility by three first gives the wrong result for fifteen."></a><figcaption>Common non-examples and common mistakes are shown and explained</figcaption></figure>
+        <figure><a class="plate" href="media/cps118-02.png"><img loading="lazy" decoding="async" width="1511" height="1133" src="media/cps118-02.png" alt="Lab agenda covering curve fitting, interpolation and a comparison of MATLAB and Python."></a><figcaption>We start with a plan for the day</figcaption></figure>
+        <figure><a class="plate" href="media/cps118-03.png"><img loading="lazy" decoding="async" width="1511" height="1133" src="media/cps118-03.png" alt="Objectives for working with polynomials, measured data, Python functions and plots."></a><figcaption>Learning goals are stated early on</figcaption></figure>
+        <figure><a class="plate" href="media/cps118-04.png"><img loading="lazy" decoding="async" width="1511" height="1133" src="media/cps118-04.png" alt="Graph comparing measurements with a fitted model, with a warning about extrapolation."></a><figcaption>Slides designed to be clear; I believe that slides should be their own notes, as a useful resource for study later.</figcaption></figure>
+        <figure><a class="plate" href="media/cps118-05.png"><img loading="lazy" decoding="async" width="1511" height="1133" src="media/cps118-05.png" alt="Checklist for verifying model fit, axis labels, units and estimates."></a><figcaption>Steps to debug are provided and explained</figcaption></figure>
+        <figure><a class="plate" href="media/cps118-06.png"><img loading="lazy" decoding="async" width="1511" height="1133" src="media/cps118-06.png" alt="Lab 8 submission instructions, deadlines and an invitation to ask the TA for help."></a><figcaption>We are very clear about the assignment format, and we are also presenting a friendly, approachable demeanour so that students feel comfortable (and feel comfortable asking for help)</figcaption></figure>
+      </section>
+      <section aria-labelledby="cps621">
+        <h3 id="cps621">CPS621 · Introduction to Multimedia Systems</h3>
+        <h4>Explanation</h4>
+        <ul>
+          <li>I walk through a problem step-by-step, introducing a bit at a time, and also discussing other cases.</li>
+        </ul>
+        <h4 id="cps621-goals">Learning Goals</h4>
+        <ul>
+          <li>Understand the physiological aspects of multimedia perception.</li>
+          <li>Understand the audio and visual elements used in multimedia systems.</li>
+          <li>Work with hardware and software to create and edit original sounds, images, and videos.</li>
+          <li>Understand and compare different multimedia compression schemes and algorithms.</li>
+          <li>Compare different methods of storage and transmission used in multimedia systems.</li>
+          <li>Create and present an original multimedia presentation using an authoring system.</li>
+        </ul>
+        <h4>Teaching Material Examples</h4>
+        <figure><a class="plate" href="media/cps621-01.png"><img loading="lazy" decoding="async" width="1816" height="1028" src="media/cps621-01.png" alt="Gamma correction exercise starting with a three-by-three intensity matrix."></a></figure>
+        <figure><a class="plate" href="media/cps621-02.png"><img loading="lazy" decoding="async" width="1816" height="1028" src="media/cps621-02.png" alt="Normalize each intensity by dividing by the maximum value, 255."></a></figure>
+        <figure><a class="plate" href="media/cps621-03.png"><img loading="lazy" decoding="async" width="1816" height="1028" src="media/cps621-03.png" alt="Square each normalized value to apply the gamma transform."></a></figure>
+        <figure><a class="plate" href="media/cps621-04.png"><img loading="lazy" decoding="async" width="1816" height="1028" src="media/cps621-04.png" alt="Scale the result by 255 and round to obtain an output image."></a></figure>
+        <figure><a class="plate" href="media/cps621-05.png"><img loading="lazy" decoding="async" width="1816" height="1028" src="media/cps621-05.png" alt="Comparison of different constants and the steps of the gamma correction algorithm."></a></figure>
+      </section>
+      <section aria-labelledby="cps843">
+        <h3 id="cps843">CPS843 / CP8307 · Introduction to Computer Vision</h3>
+        <h4>Explanation</h4>
+        <p><a href="https://drive.google.com/file/d/1Wr1QASkdQ02Skva5aZK2rJmRpXnXhZqj/view?usp=drive_link">CPS843 teaching video</a> <small>(Google Drive, access required)</small></p>
+        <ul>
+          <li>I like to make my slides very clear</li>
+          <li>I use several examples which we work through as a class</li>
+          <li>I want people to understand how to solve, not just how to do it</li>
+          <li>I taught this course for multiple semesters, so I would incorporate common mistakes from the assignments into the next slides (for take-up)</li>
+        </ul>
+        <p>Things I might do differently (as this was my first course):</p>
+        <ul>
+          <li>More active learning</li>
+        </ul>
+        <p>I was very active on the ticketing system responding to student questions: <a href="http://rtc.cs.torontomu.ca">rtc.cs.torontomu.ca</a></p>
+        <h4 id="cps843-goals">Learning Goals</h4>
+        <ul>
+          <li>Understand the principle of camera model and camera calibration.</li>
+          <li>Familiar with basic image processing techniques.</li>
+          <li>Understand concepts of projective geometry and its applications to computer vision.</li>
+          <li>Know the principle of 2D and 3D transformation</li>
+          <li>Comprehend the algorithms of feature detection and matching</li>
+          <li>Understand the principle and algorithms of stereo vision and structure from motion</li>
+          <li>Familiar with the state-of-the-art development in computer vision</li>
+        </ul>
+      </section>
+      <section aria-labelledby="loops">
+        <h3 id="loops">CS1 Loops (MT1)</h3>
+        <h4>Explanation</h4>
+        <p>Created a novel Think-Pair-Teach (adaptation of Think-Pair-Share intended for limited time availability).</p><p>During the TEACH section, we will go through a loop of:</p>
+        <ul>
+          <li>Ask for hands raised</li>
+          <li>If no hands raised, we can call on a group we liked (during pair) or a group with a previous hand up</li>
+          <li>If really nobody wants to talk, we explain it ourselves</li>
+        </ul>
+        <p>Make sure to acknowledge their proposal: a short follow up question, or just saying that it was good and quickly re-explain, and then segue into the next portion for solving.</p><p>From the sources for think-pair-share:</p>
+        <ul>
+          <li>The sharing part is less valuable</li>
+          <li>Don’t put people on the spot</li>
+          <li>It also helps the students read the code of others (reading code and writing code are different skills)</li>
+          <li>Hence, we can do a think-pair-teach</li>
+        </ul>
+        <h4 id="loops-goals">Learning Goals</h4>
+        <ul>
+          <li>Understand the structure and purpose of Python for loops and while loops.</li>
+          <li>Write an algorithm using loops.</li>
+        </ul>
+        <h4>Slides</h4>
+        <figure><a class="plate" href="media/loops-01.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-01.png" alt="Side-by-side Python for and while loops that each print the numbers one through three."></a><figcaption>Slide 1: we use clear and consistent colour coding to reduce cognitive load and also use the name in the definition to promote understanding and long-term memory.</figcaption></figure>
+        <figure><a class="plate" href="media/loops-02.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-02.png" alt="Think, Pair, Teach instructions with four minutes for each stage."></a><figcaption>Slide 2: we introduce the plan so that the students know the direction the lesson is headed</figcaption></figure>
+        <figure><a class="plate" href="media/loops-03.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-03.png" alt="Individual exercise to detect duplicate numbers using both a for loop and a while loop."></a><figcaption>Slide 3: We include the examples on this slide as well for the student who perhaps didn’t take notes for whatever reason quickly enough</figcaption></figure>
+        <figure><a class="plate" href="media/loops-04.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-04.png" alt="Paired exercise to compare and debug two solutions to the duplicate detection problem."></a><figcaption>Slide 4: again, we provide instructions</figcaption></figure>
+        <figure><a class="plate" href="media/loops-05.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-05.png" alt="A worked example using a while loop, a for loop and a flag to detect a duplicate."></a><figcaption>Slide 5: this slide may be edited live with notes from the students</figcaption></figure>
+      </section>
+      <section aria-labelledby="conditionals">
+        <h3 id="conditionals">CS1 Conditionals (MT2)</h3>
+        <h4>Explanation</h4>
+        <p>Taught CS1 (if statements) using the following constraints:</p>
+        <ul>
+          <li>Adapt to Formative Learning Assessments</li>
+          <li>Quiet non-participatory class</li>
+        </ul>
+        <h4 id="conditionals-goals">Learning Goals</h4>
+        <ul>
+          <li>Understand the structure and purpose of a Python conditional block; if, elif, else</li>
+          <li>Trace and evaluate variable values after passing through a conditional block.</li>
+        </ul>
+        <h4>Formal Learning Assessment Approach</h4>
+        <p>Here’s a flowchart for how to approach formal learning assessments in the course (which I then deployed in this teaching session):</p>
+        <figure><a class="plate" href="media/conditionals-01.png"><img loading="lazy" decoding="async" width="1280" height="960" src="media/conditionals-01.png" alt="Decision tree for choosing a follow-up activity based on the class response to a formative question."></a></figure>
+        <h4>Formative Assessment</h4>
+        <p>Example of our Formative Assessment slide. PollEverywhere was used since it gave a shortlink and QR code, had a timer (to ensure that once the technology comes back out they aren’t able to use ChatGPT) and showed the anonymized results of a class poll for free.</p>
+        <figure><a class="plate" href="media/conditionals-02.png"><img loading="lazy" decoding="async" width="1570" height="888" src="media/conditionals-02.png" alt="Timed poll asking for the value of num after an if, elif and else block."></a></figure>
+        <p>Example of the PE layout and responses which can be shown on screen:</p>
+        <figure><a class="plate" href="media/conditionals-03.png"><img loading="lazy" decoding="async" width="2048" height="974" src="media/conditionals-03.png" alt="Poll Everywhere chart comparing responses to the Python conditional question."></a></figure>
+        <h4>Slides for the think-pair-share section</h4>
+        <figure><a class="plate" href="media/conditionals-04.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-04.png" alt="Think, Pair, Share instructions for individual reasoning, paired discussion and sharing."></a></figure>
+        <figure><a class="plate" href="media/conditionals-05.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-05.png" alt="Individual exercise to trace a conditional block in one minute."></a></figure>
+        <figure><a class="plate" href="media/conditionals-06.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-06.png" alt="Two-minute prompt for partners to compare and debug their answers."></a></figure>
+        <figure><a class="plate" href="media/conditionals-07.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-07.png" alt="Space to record students’ reasoning as they share solutions with the class."></a></figure>
+      </section>
+      <section aria-labelledby="tutoring">
+        <h3 id="tutoring">Tutoring</h3>
+        <p>A summary of all my tutoring experience:</p>
+        <ul>
+          <li>Toronto Public Library Leading to Reading &amp; Private Tutoring (TutorSimple): tutored three early-elementary students in reading and math</li>
+          <li>High School: Tutored ~5 high school students in computer science, math</li>
+        </ul>
+      </section>
+    </section>
+    <section aria-labelledby="reflections">
+      <h2 id="reflections"><span>06</span>Reflections</h2>
 
-			<section id="purpose">
-				<h2>1. Purpose</h2>
-				<p>
-					A personal academic site can be both an archive and an invitation:
-					a place to find current work, follow an idea, or get in touch. This
-					placeholder sketches that structure without pretending the content
-					is finished.
-				</p>
-			</section>
+      <section aria-labelledby="online-learning">
+        <h3 id="online-learning">Online Learning</h3>
+        <p>For personal context, online learning for me (COVID-19) covered most of the second semester of my 2nd, the entire 3rd, and the first half of my 4th year of undergrad. I was at UofT Mississauga, working on a CS/Statistics double major and a math minor. The initial transition was a textbook case of Emergency Remote Teaching (ERT) (Toti &amp; Alipour, 2021). Given the stress caused both by the environment transition and the fear of a global catastrophe, mental health was a primary focus (Huckins et al., 2020) as informed by cognitive load theory (Sweller, 1988), pointing to reduced capacity for learning under these emotionally-taxing conditions. For a statistics course my final project surveyed the mental health of my classmates with regards to COVID-19; both through my survey and anecdotally, it seemed like extroverts were most affected, with many complaints that they were isolated away from friends (Rose et al., 2022).</p>
+        <p>Working (or attending lectures) from home comes with the concern that the distractions and comfort may cause students and workers to not pay attention. In a lecture hall, the social expectations that come from being surrounded by peers and teachers enforces decorum, whereas a cameras-off Zoom room does not enforce such requirements and so distractions abound. This is particularly alarming since focus is a prerequisite for all learning (Al-Shalabi, 2015). Though forced attendance is ineffective at asserting learning since learning hinges on focus/desire primarily and pedagogical techniques secondly (Kapoor et al., 2021), in an in-person lecture the students must at least pretend to be paying attention. Active learning through Zoom breakout rooms also suffers from the attention issue; in my experience, there would often be classmates in the breakout rooms who would say or do nothing.</p>
+        <p>Of particular concern for the professors was the delivery of online examinations; students agree that cheating is easier online (Griffiths, 2022). Some of my professors required us to have our computer cameras on and hands visible throughout the examination, others used browser monitoring tools (<em>Respondus LockDown Browser - Centre for Teaching Support &amp; Innovation</em>, n.d.), still others redesigned the exam for it to be open-book appropriate (i.e. fewer factual questions) which have been found to reduce the psychological burden on the examinees (Damania et al., 2021). When in-person lectures resumed in 2022, ChatGPT had not become commonplace, whether for cheating or for instruction (naturally, with each passing year, ChatGPT becomes more reliable) (Ouh et al., 2026).</p>
+        <p>As I conclude, let us now discuss the benefits of online learning. If a large lecture goes online, the slides are equally (and clearly) visible for all students, and there may be fewer distractions from classmates depending on chat settings. There may be less fear of negative evaluation (FNE) since students would not perceive a large crowded lecture hall of peers around them. Zoom breakout rooms make it easier to have active learning when compared to a large lecture hall’s seating arrangement, and to compensate for the aforementioned lower percentage of participating students the groups could be increased in size. As a potential idea for the future, the local-screen nature of online learning could make lessons set up as interactive, collaborative games (gamification) a useful option (assuming they have been thoroughly tested and confirmed to work); being on your computer and communicating with the breakout room through your headset, the environment is very similar to an online game setup, and this is much more engaging than a standard online lecture which may easily cause the student to fall asleep on their couch.</p>
+        <h4>Works Cited</h4>
+        <p class="citation">Al-Shalabi, N. (2015). Keeping Students Engaged: A Prerequisite for Learning. <em>Mediterranean Journal of Social Sciences</em>. <a href="https://doi.org/10.5901/mjss.2015.v6n5p576">https://doi.org/10.5901/mjss.2015.v6n5p576</a></p>
+        <p class="citation">Damania, T., Sharma, S., &amp; Joegi, A. (2021). Remote online open book exams – students’ view. <em>The Clinical Teacher</em>, <em>18</em>(3), 215–216. <a href="https://doi.org/10.1111/tct.13288">https://doi.org/10.1111/tct.13288</a></p>
+        <p class="citation">Griffiths, B. J. (2022). Mitigating cheating during online proctored exams. <em>Research on Education and Media</em>, <em>14</em>(2), 9–14. <a href="https://doi.org/10.2478/rem-2022-0016">https://doi.org/10.2478/rem-2022-0016</a></p>
+        <p class="citation">Huckins, J. F., daSilva, A. W., Wang, W., Hedlund, E., Rogers, C., Nepal, S. K., Wu, J., Obuchi, M., Murphy, E. I., Meyer, M. L., Wagner, D. D., Holtzheimer, P. E., &amp; Campbell, A. T. (2020). Mental Health and Behavior of College Students During the Early Phases of the COVID-19 Pandemic: Longitudinal Smartphone and Ecological Momentary Assessment Study. <em>Journal of Medical Internet Research</em>, <em>22</em>(6), e20185. <a href="https://doi.org/10.2196/20185">https://doi.org/10.2196/20185</a></p>
+        <p class="citation">Kapoor, S., Oosterveen, M., &amp; Webbink, D. (2021). The price of forced attendance. <em>Journal of Applied Econometrics</em>, <em>36</em>(2), 209–227. <a href="https://doi.org/10.1002/jae.2781">https://doi.org/10.1002/jae.2781</a></p>
+        <p class="citation">Ouh, E. L., Tan, K. W., Lo, S. L., Siew Gan, B. K., &amp; Zhang, Y. (2026). ChatGPT, Can You Generate Multiple-Choice Questions for an Undergraduate Computing Course? An Evaluation of its Effectiveness Using Classical Test Theory. <em>ACM Transactions on Computing Education</em>, 3858331. <a href="https://doi.org/10.1145/3858331">https://doi.org/10.1145/3858331</a></p>
+        <p class="citation"><em>Respondus LockDown Browser—Centre for Teaching Support &amp; Innovation</em>. (n.d.). Retrieved November 4, 2026, from <a href="https://teaching.utoronto.ca/resources/respondus-lockdown-browser/">https://teaching.utoronto.ca/resources/respondus-lockdown-browser/</a></p>
+        <p class="citation">Rose, A. J., Campione-Barr, N., Killoren, S. E., &amp; Rote, W. M. (2022). Adolescents’ In-Person and Online Interactions With Friends During the COVID-19 Pandemic: Associations With Loneliness and Depressive Symptoms. <em>Merrill-Palmer Quarterly</em>, <em>68</em>(3), 296–316. <a href="https://doi.org/10.1353/mpq.2022.0014">https://doi.org/10.1353/mpq.2022.0014</a></p>
+        <p class="citation">Sweller, J. (1988). Cognitive Load During Problem Solving: Effects on Learning. <em>Cognitive Science</em>, <em>12</em>(2), 257–285. <a href="https://doi.org/10.1207/s15516709cog1202_4">https://doi.org/10.1207/s15516709cog1202_4</a></p>
+        <p class="citation">Toti, G., &amp; Alipour, M. A. (2021). Computer Science Students’ Perceptions of Emergency Remote Teaching: An Experience Report. <em>SN Computer Science</em>, <em>2</em>(5), 378. <a href="https://doi.org/10.1007/s42979-021-00733-2">https://doi.org/10.1007/s42979-021-00733-2</a></p>
+      </section>
+      <section aria-labelledby="accessibility">
+        <h3 id="accessibility">Accessibility and Positionality</h3>
+        <p><a href="https://factory.cancred.ca/obv3/credentials/a1aa50ef2b8a42028353eeb4762d91c059150938">View credential</a> &ensp; <a href="https://passport.cancred.ca/app/badge/info/45278">Badge details</a></p>
+        <figure><a class="plate" href="media/accessibility-01.png"><img loading="lazy" decoding="async" width="1080" height="1080" src="media/accessibility-01.png" alt="Disability Justice Ambassador badge from Toronto Metropolitan University."></a><figcaption>The above badge was received due to my service on TMU’s AAS (Accessibility and Accomodation Support Department) Student Advisory Committee.</figcaption></figure>
+      </section>
+      <section aria-labelledby="ai-in-the-classroom">
+        <h3 id="ai-in-the-classroom">AI in the Classroom</h3>
+        <p><em>As an AI language model…</em></p>
+        <p>Much ink has been spilled about what the spectre of GenAI means for education in the classroom, in the examination hall, and in the workplaces that (in my teaching, the undergrad computer science students) will soon occupy. Unlike traditional classroom knowledge sources—textbooks and academic papers—AI output is continually improving but not peer-reviewed, and its context, shaped by its training data and fast, agentic reading, is broad but perhaps lacking in primary-source human experience. Unlike traditional tools that computer students use for cheating—Chegg, classmates—AI can generalize to arbitrary questions and is trained to sound human-like (though it still fails at this, in my opinion, and it is detectable) (Bertram Gallant et al., 2026). Unlike traditional tools used by software engineers—documentation, Stack Overflow, linters—AI is extremely fast and can one-shot the implementation of code, but remains ironically compiler-like in that 1) it does not magically know the coder’s precise intention for how the code works and 2) it needs to be spoon-fed context for what it is being tasked with (Kabir et al., 2024). Compared to traditional teachers and tutors, AI can re-explain and rephrase in a way the student prefers (though a tutor is better able to do this than a large-classroom teacher) and is also (depending on how it is deployed) less expensive. Put simply, and specific to the fears in the teaching context, AI threatens to do the students’ work for them in perhaps the most effective way thus far; given all of this, I discuss my philosophy of using AI in the classroom.</p>
+        <p>I would not start with AI, as student learning requires independent exploration and synapse-building, though this is most effective for anxiety and for cheating-avoidance if the stakes are low. Therefore, I am a proponent of active learning; at the introduction of a concept I would naturally explain it first (for direction) while in other contexts such as thinking questions or debugging I would look at experiential learning, but engaged work is a key part of my teaching philosophy, which has been shown in my CS1 teaching experience slides through practice problems and think-pair-share. I have experienced it myself in reversed-classrooms that I’ve taken; I appreciated how active learning forces the student to do and try immediately, rather than taking notes passively, forgetting them, and then needing to cram the content back in prior to the exam. A bit of challenge, within reason (and the ZPD) is necessary for the student to experience roadblocks in their solution and get used to doing so such that new questions on the exam do not cause a freeze; naturally, the solutions and potential errors are discussed (see my CS1 conditional slides and my CPS118 slides). At least some pen-and-paper coding is appropriate, since it gets the students to think deeply about the syntax and sketch out their design choices first while also getting the memorization benefits of physical writing; I don’t believe that autocomplete makes this futile, and I would extend this logic to the “advanced autocomplete” that is generative AI (<em>Teaching Computer Science in the Era of Generative AI</em>, n.d.). I also think that disarming the desire for AI works when we can view learning (within the active learning context) as an exploratory journey. I want students to try writing a code solution, trace and debug it, ask questions or give comments about it, and feel extremely comfortable doing so. Concretely, in my CS1 Conditionals teaching slides I have a slide which is editable for live classroom notes and discussion during the take-up.  This is most effective in small classrooms but can work in a big classroom using any of a variety of technologies and techniques for 1) trying out and checking the correctness for the implementation and 2) submitting feedback about their thoughts on the AI. This is where AI begins to be useful as a tutor or teacher’s assistant.</p>
+        <p>Still, AI does have a place in my classroom as a tutor and as a tool to be studied. An introductory C course may teach and encourage the use of GDB and Valgrind since they speed up debugging, and AI is similar. Students should know what AI can and cannot accomplish, where AI might make mistakes, and similar in the context of the course. For example, in CPS305 (Data Structures), the code simply running is not sufficient; the program must conform to time-complexity constraints, the desires of the client, and similar. I believe that this is in accordance with TMU’s task force (Toronto Metropolitan University, 2026), which asks courses to identify what students should be able to do independently and what they should do with AI support. All of this said, we are still in the early stages of AI in the classroom, and so developing strong policies around AI is going to take experimentation on the part of course instructors; I am very willing to do this kind of internal research in my classrooms, and if it results in a paper or two, even better.</p>
+        <h4>Works Cited</h4>
+        <p class="citation">Bertram Gallant, T., Davis, M., &amp; Khan, Z. R. (2026). Academic integrity in the age of AI. Cambridge University Press. <a href="https://doi.org/10.1017/9781009672078">https://doi.org/10.1017/9781009672078</a></p>
+        <p class="citation">Kabir, S., Udo-Imeh, D. N., Kou, B., &amp; Zhang, T. (2024). Is Stack Overflow Obsolete? An Empirical Study of the Characteristics of ChatGPT Answers to Stack Overflow Questions. Proceedings of the CHI Conference on Human Factors in Computing Systems, 1–17. <a href="https://doi.org/10.1145/3613904.3642596">https://doi.org/10.1145/3613904.3642596</a></p>
+        <p class="citation">Teaching Computer Science in the Era of Generative AI. (n.d.). Retrieved <a href="https://youtu.be/rKJY-Ycao1E?si=-63p-kQw-ysBsshV">https://youtu.be/rKJY-Ycao1E?si=-63p-kQw-ysBsshV</a></p>
+        <p class="citation">Toronto Metropolitan University. (2026). Generative Artificial Intelligence Leadership Task Force Report. <a href="https://www.torontomu.ca/artificial-intelligence/task-force-report/">https://www.torontomu.ca/artificial-intelligence/task-force-report/</a></p>
+      </section>
+    </section>
+    <section aria-labelledby="student-feedback">
+      <h2 id="student-feedback"><span>07</span>Student Feedback</h2>
 
-			<section id="specimen">
-				<h2>2. A typeset specimen</h2>
-				<div class="definition">
-					<p>
-						<strong>Definition.</strong> A document-style page presents its
-						content in a clear reading order, with headings that make each
-						part easy to find.
-					</p>
-				</div>
-				<div class="theorem">
-					<p>
-						<strong>Proposition.</strong> A contents list can make a long
-						page easier to navigate when each entry points to a named section.
-					</p>
-				</div>
-				<div class="proof">
-					<p>
-						<strong>Proof.</strong> Each link takes the reader to its matching
-						section, so the document remains readable from top to bottom while
-						also supporting direct navigation.
-					</p>
-				</div>
-			</section>
+      <section aria-labelledby="piazza">
+        <h3 id="piazza">Piazza</h3>
+        <figure><a class="plate" href="media/piazza-01.png"><img loading="lazy" decoding="async" width="2048" height="964" src="media/piazza-01.png" alt="A Piazza post thanking Christopher for his help in STA107."></a></figure>
+        <p>Piazza was the platform we used for course fora at UofT in undergrad, where students can ask questions and classmates, TAs and professors can answer questions about the course content.</p><p>I was very active on Piazza throughout undergrad to the point that I had other students personally thanking me (the above screenshot from the course STA107)</p>
+        <figure><a class="plate" href="media/piazza-03.png"><img loading="lazy" decoding="async" width="2048" height="970" src="media/piazza-03.png" alt="STA107 Piazza report showing 328 contributions by Christopher Indris out of 743 class contributions."></a></figure>
+        <figure><a class="plate" href="media/piazza-04.png"><img loading="lazy" decoding="async" width="1351" height="1114" src="media/piazza-04.png" alt="STA107 Piazza activity with 162 questions, a 93% answer rate and a seven-minute average response time."></a><figcaption>More evidence of my activity from the same course (STA107).</figcaption></figure>
+        <figure><a class="plate" href="media/piazza-05.png"><img loading="lazy" decoding="async" width="2048" height="963" src="media/piazza-05.png" alt="Christopher Indris’s Piazza profile showing Top Student badges across courses."></a><figcaption>My Piazza profile. In the “Classes taken on Piazza” profile, the blue “TS” badge indicates “Top Student”; given to the student(s) who provide the most useful answers in that course’s Piazza forum. I was extremely active on Piazza and I enjoyed the engagement of helping others, hence the many blue badges.</figcaption></figure>
+      </section>
+      <section aria-labelledby="ta-feedback">
+        <h3 id="ta-feedback">From Students I’ve TAed</h3>
+        <figure><a class="plate" href="media/ta-feedback-01.png"><img loading="lazy" decoding="async" width="2048" height="1379" src="media/ta-feedback-01.png" alt="An anonymized student email thanking Christopher for guidance, detailed explanations and encouragement during labs."></a></figure>
+      </section>
+      <section aria-labelledby="mt1-feedback">
+        <h3 id="mt1-feedback">MT1 Feedback</h3>
+        <p>Based on the student feedback for my CS1 Loops lesson (where we did a think-pair-teach to solve a task with python loops) in a small classroom, students praised my circulating around the tables to provide feedback and reassurance, and how I drew on work I had seen from the groups during quiet periods during the teach/share portion. Nearly all students rated the sense of learning community positively.</p>
+        <h4>Selected examples of student feedback</h4>
+        <blockquote><p>- Engaging Activity Start: Starting with a think-pair-share activity was an excellent choice, it got everyone actively thinking and discussing the material right from the beginning.</p><p>- Clear Expectations &amp; Workflow: You did a great job framing the session by outlining how the topic and activity would flow so everyone understood the structure.</p><p>- Proactive Time Management: Stating the exact time limits and keeping a visible timer on screen helped maintain a good pace and kept the class on track throughout the activity.</p></blockquote>
+      </section>
+    </section>
+    <section aria-labelledby="research">
+      <h2 id="research"><span>08</span>Pedagogical Research</h2>
 
-			<section id="next">
-				<h2>3. What comes next</h2>
-				<p class="no-indent">Over time, this page can grow to include:</p>
-				<ul>
-					<li>research and selected projects;</li>
-					<li>teaching materials and resources;</li>
-					<li>notes, writing, and ways to get in touch.</li>
-				</ul>
-			</section>
-		</article>
-	</body>
+      <section aria-labelledby="ututors">
+        <h3 id="ututors">ECO399 · UTutors: a UofT x TDSB tutoring program and research study</h3>
+        <p>For an undergraduate research program (<a href="https://utm.calendar.utoronto.ca/course/eco399y5">ECO399</a>), my undergrad colleagues and I were tasked with designing a tutoring program where UofT students would tutor TDSB students (our proposal was sent to both institutions and approved).</p>
+        <p>While the project has concluded, a first draft of our webpage is available <a href="https://chrisindris.github.io/ututors/">here</a>.</p>
+        <blockquote><p>…First, he helped lead the development of a proposed pilot project to create a volunteer tutoring program at the University of Toronto, and then test its effectiveness. The work entailed meeting regularly with me, other research assistants, and stakeholders to determine how realistically to implement such a program. Chris created a web site that could accommodate sign-up for both volunteer tutors and volunteer tutees (and their parents). I have since sent this proposal to the Dean of Arts and Science to begin getting the pilot off the ground. If successful, it will be due in large part to Chris’ attention to detail and web design skills…</p><p>Feedback from the principal investigator</p></blockquote>
+        <h4>Purpose</h4>
+        <p>When the proposal was being developed in Summer 2022, in-person classes had largely resumed as normal after the COVID-19 pandemic, though evidence was emerging about serious effects on the learning of school-aged children. This included depression due to isolation, anxiety, and “Zoom fatigue” due to long hours in front of a computer screen leading to decreased focus (Baloran, 2020; Basch et al., 2025; Houghton et al., 2022).</p>
+        <p>The closures had also widened inequities in learning access: already-privileged wealthy students may have a seamless transition to private tutors, therapists, personal computers, high-speed internet, noise-cancelling headphones, and other advantages (Crow, n.d.; Golden et al., 2023); students with special needs may have had designated educators, resource rooms and adaptive technology that are now unavailable (Zuo &amp; Miller Juvé, 2021); impoverished students may now have fallen years behind their classmates (Lewis &amp; Kuhfeld, n.d.).</p>
+        <h4>Goals</h4>
+        <p>Private tutoring is one of the (if not the) most effective institutional structures of learning, since there is a trained MKO (Akinwumi et al., 2026) present to provide full attention and a customized experience. However, it also perhaps has the highest price per student-hour of any setup, which is why few students have access to it. Therefore, we launched UTutors to be beneficial to all parties: the TDSB students received free tutoring; the UofT students received co-curricular record accreditation for their CVs; UofT and we as researchers were able to have a supported research subject; the TDSB got free tutoring for their students and could also benefit from the knowledge generated by the study.</p>
+        <h4>Works Cited</h4>
+        <p class="citation">Akinwumi, P. O., Qian, M., Akande, I. O., &amp; Babatope, O. A. (2026). Artificial intelligence as the More Knowledgeable Other (MKO) 2.0: Metadata-driven adaptive scaffolding for narrative comprehension. <em>Frontiers in Artificial Intelligence</em>, <em>9</em>, 1933178. <a href="https://doi.org/10.3389/frai.2026.1933178">https://doi.org/10.3389/frai.2026.1933178</a></p>
+        <p class="citation">Baloran, E. T. (2020). Knowledge, Attitudes, Anxiety, and Coping Strategies of Students during COVID-19 Pandemic. <em>Journal of Loss and Trauma</em>, <em>25</em>(8), 635–642. <a href="https://doi.org/10.1080/15325024.2020.1769300">https://doi.org/10.1080/15325024.2020.1769300</a></p>
+        <p class="citation">Basch, J. M., Albus, P., &amp; Seufert, T. (2025). Fighting Zoom fatigue: Evidence-based approaches in university online education. <em>Scientific Reports</em>, <em>15</em>(1), 7091. <a href="https://doi.org/10.1038/s41598-025-90973-6">https://doi.org/10.1038/s41598-025-90973-6</a></p>
+        <p class="citation">Crow, O. (n.d.). <em>Education Inequality During COVID-19: How Remote Learning Is Widening the Achievement Gap and Spurring the Need for Judicial Intervention</em>.</p>
+        <p class="citation">Golden, A. R., Srisarajivakul, E. N., Hasselle, A. J., Pfund, R. A., &amp; Knox, J. (2023). What was a gap is now a chasm: Remote schooling, the digital divide, and educational inequities resulting from the COVID-19 pandemic. <em>Current Opinion in Psychology</em>, <em>52</em>, 101632. <a href="https://doi.org/10.1016/j.copsyc.2023.101632">https://doi.org/10.1016/j.copsyc.2023.101632</a></p>
+        <p class="citation">Houghton, S., Kyron, M., Hunter, S. C., Lawrence, D., Hattie, J., Carroll, A., &amp; Zadow, C. (2022). Adolescents’ longitudinal trajectories of mental health and loneliness: The impact of COVID‐19 school closures. <em>Journal of Adolescence</em>, <em>94</em>(2), 191–205. <a href="https://doi.org/10.1002/jad.12017">https://doi.org/10.1002/jad.12017</a></p>
+        <p class="citation">Lewis, K., &amp; Kuhfeld, M. (n.d.). <em>Recovery still elusive: 2023-24 student achievement highlights persistent achievement gaps and a long road ahead</em>.</p>
+        <p class="citation">Zuo, L., &amp; Miller Juvé, A. (2021). Transitioning to a new era: Future directions for staff development during COVID‐19. <em>Medical Education</em>, <em>55</em>(1), 104–107. <a href="https://doi.org/10.1111/medu.14387">https://doi.org/10.1111/medu.14387</a></p>
+      </section>
+      <section aria-labelledby="numi">
+        <h3 id="numi">NUMI: an AI-powered in-class tutor for elementary school mathematics</h3>
+        <p>(the branch which is being used by 6000+ students) <a href="http://numi.org">numi.org</a></p>
+        <p>(latest features) <a href="http://dev.numi.org">dev.numi.org</a></p>
+        <p>Working paper: <a href="https://doi.org/10.26300/01qv-6c22">https://doi.org/10.26300/01qv-6c22</a></p>
+        <p>Project webpage: <a href="https://computationalresearch.ca/projects/numi">https://computationalresearch.ca/projects/numi</a></p>
+        <p>I am working with the University of Toronto’s CORE Research Lab to develop the AI system for NUMI, a research-based mathematics learning platform for students in Grades 5–9. Central challenges include implementing smooth voice-to-voice flow for tutoring discussions, facilitating independent problem-solving, and incorporating pedagogical techniques into the AI tutor’s flow.</p>
+        <p>The foundation of my current work was established through the findings of this project’s previous experiment (Oreopoulos, Philip et al., n.d.). Students receiving AI-assisted tutoring were more likely to answer correctly following a mistake and required fewer attempts to recover from errors, although they progressed more slowly through the material. Preliminary evidence also suggested that combining AI tutoring with mastery-based progression may improve retention of practiced material.</p>
+        <p class="citation">Oreopoulos, Philip, Liut, Michael, Sungu, Alp, &amp; Low, Nina. (n.d.). <em>Making AI Tutoring Productive: Evidence from a Mastery-Based Math Practice Experiment</em>. <a href="https://doi.org/10.26300/01QV-6C22">https://doi.org/10.26300/01QV-6C22</a></p>
+        <figure><a class="plate" href="media/numi-01.png"><img loading="lazy" decoding="async" width="2048" height="1145" src="media/numi-01.png" alt="NUMI teacher dashboard with class averages, assignments and scores."></a><figcaption>The classroom teacher is fully in-the-loop.</figcaption></figure>
+        <figure><a class="plate" href="media/numi-02.png"><img loading="lazy" decoding="async" width="2048" height="1321" src="media/numi-02.png" alt="NUMI maths exercise with a conversational tutor beside the question."></a><figcaption>A view of the AI.</figcaption></figure>
+      </section>
+      <section aria-labelledby="mental-health">
+        <h3 id="mental-health">The impact of COVID-19 on the student’s mental health</h3>
+        <p>In late 2020, I helped design, conduct, analyze, and report the results of a survey of my classmates' self-reported mental health status as a result of the COVID-related switch to online course delivery (Advani et al., 2020). I believe the study has pedagogical ramifications (and is thus worth mentioning here) because it let students rate their levels of stress, anxiety, and depression before and after the pandemic while also letting them report probable causes for changes in their emotions (multiple-select). Some causes were directly related to online school, whereas others were related to the pandemic overall. Pre-existing stress, anxiety and depression have been shown to negatively impact learning abilities by way of providing a baseline cognitive load (Ma, 2025).</p>
+        <p>I submitted it with my five classmates and co-authors for the final project of <a href="https://utm.calendar.utoronto.ca/course/sta304h5">STA304H5</a>, which the professor lauded; he mentioned that it would be used as an example for future course offerings and was “publication-ready”.</p>
+        <p class="citation">Advani, H. K., Indris, C., Ly, A., Qiu, Y., Tam, J., &amp; Wang, Z. (2020, November 25). <em>The impact of COVID-19 on the student’s mental health</em>.</p>
+        <p class="citation">Ma, X. (2025). The relationship between psychological stress and academic performance among college students: The mediating roles of cognitive load and self-efficacy. <em>Acta Psychologica</em>, <em>259</em>, 105433. <a href="https://doi.org/10.1016/j.actpsy.2025.105433">https://doi.org/10.1016/j.actpsy.2025.105433</a></p>
+        <figure><a class="plate" href="media/mental-health-01.png"><img loading="lazy" decoding="async" width="1442" height="1194" src="media/mental-health-01.png" alt="Stress scores before and during the pandemic. The median rises from about five to seven."></a></figure>
+        <figure><a class="plate" href="media/mental-health-02.png"><img loading="lazy" decoding="async" width="1442" height="1194" src="media/mental-health-02.png" alt="Anxiety scores before and during the pandemic. The median rises from about five to six."></a></figure>
+        <figure><a class="plate" href="media/mental-health-03.png"><img loading="lazy" decoding="async" width="1574" height="1292" src="media/mental-health-03.png" alt="Depression scores before and during the pandemic. The median rises from about four to six."></a></figure>
+        <figure><a class="plate" href="media/mental-health-04.png"><img loading="lazy" decoding="async" width="1598" height="1570" src="media/mental-health-04.png" alt="Survey responses on sources of stress and ways students coped during the pandemic."></a></figure>
+      </section>
+    </section>
+    <section aria-labelledby="diversity">
+      <h2 id="diversity"><span>09</span>Diversity Statement</h2>
+      <p>My practice regarding DEIA is informed by humanist research on access and comfort as a prerequisite for effective learning, my experience with students with access needs, and my lived experience as an academic who has received accommodations.</p>
+      <p>Various studies have collected self-reports of stigma and uncertainty about obtaining accommodations (Lindsay et al., 2018). Anecdotally through my work and personal experience there are difficulties in getting access; a university may have a comprehensive web directory for accessibility, but for new students (and students with disabilities) navigating this may be confusing and intimidating. To help rectify this, TMU’s Accessibility and Accommodation Support (AAS) department (<em>Academic Accommodation Support (AAS) - Toronto Metropolitan University (TMU)</em>, n.d.) has a student advisory council running peer-led support spaces, which are effectively office hours for the AAS department so that students can drop into a safe space and ask questions, which I helped design and continue to lead. Such spaces, providing community and guidance, are crucial, particularly in the all-too-common scenarios where a professor may ignore accommodation requests despite them being mandated by the institution; a space of their peers helps them feel less alone when they fight these barriers in partnership with the support of the AAS department. In addition, once accommodations have been received, there are pangs of guilt and embarrassment about having them mentioned, even when there is plenty of medical proof that an individual needs them; will others think less of me or judge me if I receive extra time on tests?</p>
+      <p>An honest and humble plan regarding classroom constraints or contingencies translates well into prioritizing access needs, as students may come into the classroom with a variety of different prior experiences and needs (Warner et al., n.d.). For a mixed-ability classroom, having a range of practice examples on the class website for students to attempt at their own pace provides practice for different levels so that all can reach the learning goals. Whole-class questions should certainly start easy (as an icebreaker) and whole-class participation (rather than just a few students) should be gently encouraged. To engage students of all abilities, a think-pair-share with informed grouping is ideal; the professor may ask for a show of hands based on each student’s calculated answer and then recommend that students attempt to group with students of a different answer. In this way, the students can discuss and debug why they arrived at an answer and learn how to calculate collectively. To help all speak during the pair portion, the professor should recommend verbally that all students share their thoughts in their group and then give ample time for this. One of the benefits of online learning was that Zoom screen share provides a consistently up-close view of the slides; I ensure that all of my tutorial slides are posted before the tutorial begins and I encourage students to follow along on a device of their choice. For the classroom challenge of disruptive students, Kounin’s model (related to Vygotsky’s social constructivism) (Levin, n.d.; Palincsar, 1998) encourages early addressing and a short correction rather than a long reprimand. This reduces prejudice and stigma about the disruptive behaviour, while also ensuring that everyone can return to a learning environment as soon as possible.</p>
+      <p>I am committed to learning and refining my approach to DEIA while providing individual support to the best of my abilities. For example, when a student in one of my courses wanted extra help, I worked through practice problems with them on a shared Zoom whiteboard; the student completed the course successfully and thanked me (see my Student Feedback section). When students make requests of me, I provide compassionate responses while balancing that with maintaining the challenge and nature of the course.</p>
+      <h4>Works Cited</h4>
+      <p class="citation"><em>Academic Accommodation Support (AAS)—Toronto Metropolitan University (TMU)</em>. (n.d.). Retrieved December 20, 2026, from <a href="https://www.torontomu.ca/accommodations/">https://www.torontomu.ca/accommodations/</a></p>
+      <p class="citation">Levin, B. (n.d.). <em>Class Management Models (Jacob Kounin)</em>. Retrieved December 20, 2026, from <a href="https://uncg.edu/~bblevin/class_management/moremodels/JacobKounin.html">https://uncg.edu/~bblevin/class_management/moremodels/JacobKounin.html</a></p>
+      <p class="citation">Lindsay, S., Cagliostro, E., &amp; Carafa, G. (2018). A Systematic Review of Barriers and Facilitators of Disability Disclosure and Accommodations for Youth in Post-Secondary Education. <em>International Journal of Disability, Development and Education</em>, 1–31. <a href="https://doi.org/10.1080/1034912X.2018.1430352">https://doi.org/10.1080/1034912X.2018.1430352</a></p>
+      <p class="citation">Palincsar, A. S. (1998). SOCIAL CONSTRUCTIVIST PERSPECTIVES ON TEACHING AND LEARNING. <em>Annual Review of Psychology</em>, <em>49</em>(1), 345–375. <a href="https://doi.org/10.1146/annurev.psych.49.1.345">https://doi.org/10.1146/annurev.psych.49.1.345</a></p>
+      <p class="citation">Warner, J. R., Baker, S. N., Jacobson, M. R., Yang, Y., Haynes, M. L., &amp; Bibriescas, N. (n.d.). <em>Access to Computer Science Education in High School: A Deeper Look into Inequities in Course Offerings</em>.</p>
+    </section>
+    <section aria-labelledby="other-experiences">
+      <h2 id="other-experiences"><span>10</span>Other Experiences</h2>
+
+      <section aria-labelledby="three-minute-thesis">
+        <h3 id="three-minute-thesis">My Three Minute Thesis Talk</h3>
+        <p>My public 3MT talk on AI for teaching (albeit in the context of teaching workers on assembly lines) i.e. my MSc thesis</p>
+        <p><a href="https://youtu.be/Cx_5v951YBk?si=TcX6v7KxLp6tykOE">2024 TMU 3MT®: Christopher Indris</a></p>
+      </section>
+    </section>
+    <footer><a href="#overview">Back to the top ↑</a></footer>
+  </article>
+</main>
+</body>
 </html>

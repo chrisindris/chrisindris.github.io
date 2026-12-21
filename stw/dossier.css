@@ -1,0 +1,182 @@
+/* Page shell. LaTeX.css provides the type, counters and document elements. */
+.dossier {
+  --body-bg-color: #fdfcf8;
+  --body-color: #232323;
+  --link-visited: #852f31;
+  --ink: var(--body-color);
+  --accent: var(--link-visited);
+  --quiet: #655e55;
+  --paper: var(--body-bg-color);
+  --line: #d8d1c5;
+  --rail: #f6f4ee;
+  --gutter: clamp(2.25rem, 5vw, 5rem);
+  display: grid;
+  grid-template-columns: 17rem minmax(0, 1fr);
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  hyphens: none;
+}
+.dossier main { min-width: 0; padding: 0 var(--gutter); }
+.dossier article { max-width: 46rem; margin: auto; counter-reset: caption figcaption; overflow-wrap: anywhere; }
+.dossier a { text-underline-offset: .18em; text-decoration-thickness: 1px; }
+.dossier a:hover { text-decoration-thickness: 2px; }
+.dossier :is(h1,h2,h3,h4) { text-wrap: balance; }
+.dossier :is(header,section,h2,h3,h4)[id] { scroll-margin-top: 2rem; }
+.dossier :focus-visible { outline: 2px solid var(--link-focus-outline); outline-offset: 3px; }
+.dossier button { color: var(--accent); cursor: pointer; border: none; background: none; }
+.dossier .skip { position: fixed; left: 1rem; top: -10rem; z-index: 10; background: var(--paper); padding: .5rem; }
+.dossier .skip:focus { top: 1rem; }
+.dossier .rail {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100dvh;
+  align-self: start;
+  background: var(--rail);
+  border-right: 1px solid var(--line);
+}
+#contents {
+  height: 100%;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #cbc4b9 transparent;
+  overscroll-behavior: contain;
+  padding: 1.55rem 1.15rem 2rem 1.4rem;
+  line-height: 1.32;
+}
+#contents a {
+  display: flex;
+  align-items: baseline;
+  gap: .65rem;
+  color: var(--ink);
+  text-decoration: none;
+  padding: .34rem .5rem;
+  border-left: 2px solid transparent;
+}
+#contents .nav-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: -.02em;
+  justify-content: space-between;
+  padding-bottom: .7rem;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: .8rem;
+}
+#contents .nav-title span { color: var(--accent); font-size: 1rem; }
+#contents .map-link { align-items: center; color: var(--accent); margin-bottom: .5rem; }
+#contents ul { padding: 0; margin: 0; list-style: none; }
+#contents .chapters > li { margin-top: .25rem; }
+#contents .chapters > li > a { font-size: .99rem; font-weight: bold; }
+#contents .chapters span { color: var(--accent); font-size: .79rem; letter-spacing: .035em; min-width: 1.08rem; }
+#contents ul ul a { padding: .23rem .2rem .23rem 2.25rem; color: var(--quiet); font-size: .93rem; }
+#contents a:hover { text-decoration: underline; color: var(--accent); }
+#contents a[aria-current] { color: var(--accent); background: #ede5dd; border-left-color: currentColor; }
+.mobile-bar, #drawer:not([open]) { display: none; }
+
+/* Title and interactive plate */
+.dossier header { text-align: center; padding: 3.1rem 0 1.7rem; }
+.dossier h1 { font-size: clamp(2.35rem, 4.2vw, 3.75rem); line-height: 1.1; letter-spacing: -.035em; margin: 0; }
+.dossier .author { font-size: 1.48rem; line-height: 1.25; letter-spacing: .055em; margin: .95rem 0 .5rem; }
+.affiliation { margin: 0; line-height: 1.35; font-size: 1rem; font-style: italic; color: var(--quiet); }
+#cosmoscope {
+  display: grid;
+  grid-template-columns: 56% 1fr;
+  align-items: center;
+  gap: 4%;
+  margin: 0;
+  padding: 1.1rem 0 1.1rem;
+  border-block: 1px solid var(--line);
+}
+.network { display: block; width: 100%; color: var(--ink); }
+.network .orbit { stroke: #b7a281; stroke-dasharray: 1.6 4; fill: none; }
+.network .edges { stroke: #b6aa99; stroke-width: 1.2; }
+.network .is-connected { stroke: var(--accent); stroke-width: 1.6; }
+.cosmoscope-node { cursor: pointer; }
+.cosmoscope-node circle { stroke: #afa18c; stroke-width: 1.2; fill: var(--paper); }
+.cosmoscope-node .ring { fill: none; stroke: transparent; }
+.cosmoscope-node text { text-anchor: middle; font-size: 17px; fill: currentColor; }
+.cosmoscope-node.is-neighbor circle:not(.ring) { stroke: var(--accent); stroke-width: 1.6; }
+.cosmoscope-node.is-selected circle:not(.ring) { fill: var(--accent); stroke: var(--accent); }
+.cosmoscope-node.is-selected .ring, .cosmoscope-node:hover .ring { stroke: var(--accent); }
+.cosmoscope-node.is-selected text { fill: white; font-weight: bold; }
+.dossier .cosmoscope-node:focus-visible { outline: none; }
+.cosmoscope-node:focus-visible .ring { stroke: var(--link-focus-outline); stroke-width: 3; }
+.map-text { padding-right: .7rem; line-height: 1.55; }
+.eyebrow { margin: 0; font-size: .77rem; color: var(--accent); letter-spacing: .16em; text-transform: uppercase; font-weight: bold; }
+#topic h2 { margin: .65rem 0; font-size: 1.55rem; line-height: 1.2; }
+#topic p { margin: 0 0 .85rem; font-size: 1.05rem; }
+#topic a { display: block; width: fit-content; margin: .3rem 0; }
+#topic a::after { content: " ↘"; }
+.hint { color: var(--quiet); font-style: italic; font-size: .9rem; line-height: 1.35; margin-top: 1.25rem; }
+
+/* Dossier text and evidence */
+.dossier article > section > h2 { margin: 3.6rem 0 1.35rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line); font-size: 1.95rem; line-height: 1.22; }
+.dossier article > section > h2 span { color: var(--accent); font-weight: normal; font-size: 1.4rem; margin-right: .8rem; }
+.dossier article > section > section:first-of-type > h3 { margin-top: 1.5rem; }
+.dossier #philosophy { margin-top: 2rem; }
+.dossier h3 { line-height: 1.32; }
+.dossier h4 { line-height: 1.35; }
+.dossier article section > p:not([class]), .dossier article li { font-size: 1.08rem; line-height: 1.72; }
+.dossier #topic p { line-height: 1.55; }
+.dossier article :is(ul,ol) { padding-left: 1.5em; }
+.dossier article li + li { margin-top: .3rem; }
+.dossier article li::marker { color: var(--accent); }
+.dossier article hr { border: 0; border-top: 1px solid var(--line); margin-block: 2rem; }
+.dossier blockquote, .example { margin: 1.5rem 0; padding: .2rem 1.35rem 1rem; background: var(--rail); border-left: 2px solid var(--accent); }
+.dossier .citation { margin: .8em 0; padding-left: 1.65em; text-indent: -1.65em; line-height: 1.55; font-size: .98rem; }
+.dossier .table-wrap { overflow-x: auto; margin: 1.6rem 0; }
+.dossier .table-wrap table { width: 100%; --table-border-color: #514a42; overflow-wrap: normal; }
+.dossier .table-wrap :is(th,td) { vertical-align: top; line-height: 1.35; padding: .65rem .55rem; }
+.dossier .table-wrap p { font-size: .97rem; line-height: 1.42; margin: 0; }
+.dossier .table-wrap p+p { margin-top: .5rem; }
+.dossier tbody tr:nth-child(even) { background: var(--rail); }
+.dossier .cols-6 table { min-width: 42rem; }
+.dossier .cols-4 table { min-width: 36rem; }
+.dossier .cols-3 table { min-width: 30rem; }
+.dossier .cols-2 td:first-child { width: 30%; }
+.dossier figure { margin: 1.9rem 0; }
+.dossier .plate { display: block; width: fit-content; max-width: 100%; margin: auto; cursor: zoom-in; }
+.dossier .plate img { height: auto; max-height: 33rem; object-fit: contain; }
+.dossier .plate:hover { outline: 1px solid var(--line); }
+.dossier [src*="mentoring-"], .dossier [src*="accessibility-"] { width: 16rem; }
+.dossier figcaption { margin-top: .6rem; line-height: 1.5; color: var(--quiet); }
+.dossier footer { padding: 1.5rem 0 3rem; margin-top: 3rem; border-top: 1px solid var(--line); }
+@media (max-width: 62rem) {
+  .dossier { display: block; --gutter: clamp(1.1rem, 5vw, 3rem); }
+  .dossier .rail { position: static; height: auto; }
+  .dossier.enhanced .rail { display: none; }
+  .dossier.enhanced .mobile-bar {
+    display: flex; align-items: center; justify-content: space-between;
+    position: sticky; top: 0; z-index: 5; padding: 0 var(--gutter);
+    background: var(--paper); border-bottom: 1px solid var(--line);
+  }
+  .mobile-bar a { font-style: italic; text-decoration: none; color: var(--quiet); }
+  #open-menu { display: flex; align-items: center; gap: .55rem; padding: .7rem 0; }
+  #drawer { margin: 0; width: min(21rem,90vw); max-width: none; height: 100dvh; max-height: none; background: var(--rail); color: var(--ink); padding: 0; border: 0; }
+  #drawer[open] { display: flex; flex-direction: column; }
+  #drawer::backdrop { background: rgb(21 18 15 / 40%); }
+  html:has(#drawer[open]) { overflow: hidden; }
+  #close-menu { margin-left: auto; min-height: 46px; padding: .5rem 1.4rem; }
+  #contents { padding-top: 0; }
+  #drawer #contents a { min-height: 44px; align-items: center; }
+  .dossier :is(header,section,h2,h3,h4)[id] { scroll-margin-top: 4.5rem; }
+  .dossier header { padding-top: 2rem; }
+}
+@media (max-width: 41rem) {
+  #cosmoscope { grid-template-columns: 1fr; gap: 1rem; padding: .75rem 0 1.4rem; }
+  .network { max-width: 22rem; margin: auto; }
+  .map-text { text-align: center; padding: 0; }
+  #topic a { margin-inline: auto; }
+  .hint { margin-top: .7rem; }
+  .dossier article > section > h2 { font-size: 1.65rem; }
+  .dossier .cols-2 table { min-width: 26rem; }
+}
+@media print {
+  .dossier { display: block; background: white; }
+  .dossier .rail, .dossier.enhanced .mobile-bar, #cosmoscope, .dossier footer { display: none; }
+  .dossier main { padding: 0; }
+  .dossier figure, .dossier tr { break-inside: avoid; }
+  .dossier .table-wrap { overflow: visible; }
+  .dossier .table-wrap table { min-width: 0; font-size: 9pt; }
+}
