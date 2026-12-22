@@ -123,7 +123,49 @@
 .dossier article li + li { margin-top: .3rem; }
 .dossier article li::marker { color: var(--accent); }
 .dossier article hr { border: 0; border-top: 1px solid var(--line); margin-block: 2rem; }
+.dossier pre code.language-python .py-keyword { color: #852f31; font-weight: bold; }
+.dossier pre code.language-python .py-name { color: #245d74; }
+.dossier pre code.language-python .py-number { color: #754c00; }
+.dossier pre code.language-python .py-operator,
+.dossier pre code.language-python .py-punctuation { color: #655e55; }
 .dossier blockquote, .example { margin: 1.5rem 0; padding: .2rem 1.35rem 1rem; background: var(--rail); border-left: 2px solid var(--accent); }
+.dossier .assessment-example { padding: 1.1rem 1.35rem 1.35rem; }
+.dossier .assessment-example h4 { margin: 0 0 .75rem; color: var(--accent); }
+.dossier .assessment-question { margin: .35rem 0 1rem; }
+.dossier .assessment-example pre {
+  margin: 0 0 1.25rem;
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.dossier .assessment-choices-label { margin: 0 0 .55rem; }
+.dossier .assessment-choices { display: grid; gap: .5rem; list-style: none; padding: 0; margin: 0; }
+.dossier .assessment-choices li {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+  align-items: center;
+  gap: .75rem;
+  min-height: 3rem;
+  margin: 0;
+  padding: .55rem .75rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  line-height: 1.45;
+}
+.dossier .assessment-choices li:first-child { border-left: 3px solid var(--accent); }
+.dossier .choice-value {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 2rem;
+  font-family: monospace;
+  font-size: 1.12rem;
+  font-weight: bold;
+  color: var(--accent);
+  background: var(--rail);
+  border: 1px solid var(--line);
+}
 .dossier .citation { margin: .8em 0; padding-left: 1.65em; text-indent: -1.65em; line-height: 1.55; font-size: .98rem; }
 .dossier .table-wrap { overflow-x: auto; margin: 1.6rem 0; }
 .dossier .table-wrap table { width: 100%; --table-border-color: #514a42; overflow-wrap: normal; }

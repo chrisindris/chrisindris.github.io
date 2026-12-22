@@ -8,6 +8,16 @@
   <link rel="stylesheet" href="latex.css/style.min.css">
   <link rel="stylesheet" href="dossier.css">
   <link rel="icon" href="data:,">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true
+      }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
   <script defer src="dossier.js"></script>
 </head>
 <body class="dossier">
@@ -164,21 +174,33 @@
       <h3>Designing Lessons and Courses</h3>
       <h4>Informative Assessment Questions</h4>
       <p>For all manner of formative assessments within a  mastery learning framework–be they on a midterm, a quiz or in an active-learning classroom–it is ideal if the questions are designed so that (assuming honest effort, no guessing) each possible selected final answer maps to a unique series of (correct or incorrect) steps taken to complete the problem. This lets the instructor isolate <em>why</em> the wrong answer was selected.</p>
-      <div class="example"><p>Our question might be designed so that it has steps 1, 2 and 3.</p><p>If the student does step 1 wrong -&gt; they would get the result that corresponds to multiple-choice option A.</p><p>If the student does step 2 wrong -&gt; they would get the result that corresponds to multiple-choice option B.</p><p>If the student does step 3 wrong -&gt; they would get the result that corresponds to multiple-choice option C.</p><p>If the student does all correctly -&gt; they get the right answer (D).</p></div>
-      <p>An explicit example:</p>
-      <p>Question: for this conditional block, what is the final value of the numeric variable num?</p>
-      <ul>
-        <li>1 # this is correct</li>
-        <li>2 # if the student thinks we go to elif first</li>
-        <li>3 # if the student thinks we do if and then elif</li>
-        <li>0 # if the student thinks that neither of them would run</li>
-      </ul>
-      <pre><code>num = 0
-foo = 5
-if foo &lt;= 5:
-    num += 1
-elif foo &gt;= 5:
-    num += 2</code></pre>
+      <div class="example">
+        <h4>Creating an Informative Assessment Question</h4>
+        <p>Define a multiple-choice question with correct answer \(a_{o}\) and incorrect answers \(a^{\complement}_{o}\), \(o \in \{A, B, C, D\}\). Without loss of generality, let's set the correct multiple choice response in this case to be \(o = D\).</p>
+        <p>Our question might be designed so that it is solved correctly with steps \(s_{i}\) (and \(s^{\complement}_{i}\) indicates a step done incorrectly), where \(i \in \{1, 2, 3\}\). For example, a correct solve would be:</p>
+        <p>\(s_{1} \implies s_{2} \implies s_{3} \implies a_{D}\)</p>
+        <p>Ideally, we want to design the question such that getting a particular step wrong leads to a unique listed incorrect answer (and thus the answer gives approximate indication of the error):</p>
+        <p>\(s^{\complement}_{1} \implies s_{2} \implies s_{3} \implies a^{\complement}_{A}\)</p>
+        <p>\(s_{1} \implies s^{\complement}_{2} \implies s_{3} \implies a^{\complement}_{B}\)</p>
+        <p>\(s_{1} \implies s_{2} \implies s^{\complement}_{3} \implies a^{\complement}_{C}\)</p>
+        <p>If the student makes multiple errors, they would get an answer that is not one of the listed multiple-choice options, which immediately indicates to the student that they have erred.</p></div>
+      <div class="example assessment-example">
+        <h4>Explicit Example</h4>
+        <p class="assessment-question"><strong>Question:</strong> For this conditional block, what is the final value of the numeric variable <code>num</code>?</p>
+        <pre><code class="language-python"><span class="py-name">num</span> <span class="py-operator">=</span> <span class="py-number">0</span>
+<span class="py-name">foo</span> <span class="py-operator">=</span> <span class="py-number">5</span>
+<span class="py-keyword">if</span> <span class="py-name">foo</span> <span class="py-operator">&lt;=</span> <span class="py-number">5</span><span class="py-punctuation">:</span>
+    <span class="py-name">num</span> <span class="py-operator">+=</span> <span class="py-number">1</span>
+<span class="py-keyword">elif</span> <span class="py-name">foo</span> <span class="py-operator">&gt;=</span> <span class="py-number">5</span><span class="py-punctuation">:</span>
+    <span class="py-name">num</span> <span class="py-operator">+=</span> <span class="py-number">2</span></code></pre>
+        <p class="assessment-choices-label"><strong>Multiple choice options (value of <code>num</code>) and explanations:</strong></p>
+        <ol class="assessment-choices">
+          <li><span class="choice-value">1</span><span>The correct answer.</span></li>
+          <li><span class="choice-value">2</span><span>The student assumes the <code>elif</code> branch is checked first.</span></li>
+          <li><span class="choice-value">3</span><span>The student assumes both the <code>if</code> and <code>elif</code> branches run.</span></li>
+          <li><span class="choice-value">0</span><span>The student assumes neither branch would run.</span></li>
+        </ol>
+      </div>
       <h3 id="constraint-handling">Research-Backed In-Class Constraint Handling</h3>
       <p>Here is a table of various constraints or challenges that may occur in a classroom, with theory-backed justification for how I would implement a fix.</p>
       <div class="table-wrap cols-2 constraints" role="region" aria-label="Classroom constraints and responses" tabindex="0">
@@ -203,7 +225,7 @@ elif foo &gt;= 5:
         </tr>
         <tr>
           <td><p>All students are quiet and not participating (in the case where nobody answers the kahoot)</p></td>
-          <td><p>We would avoid immediately calling on individual students, which may increase anxiety. Instead, we would begin with anonymous Kahoot responses, provide enough thinking time, and allow students to discuss their reasoning in pairs before inviting volunteers to share.</p><p>During the two minutes for the think-pair share, we will walk around also.<br>Encouragement is also good</p><p>We can run a second kahoot</p><p>Feel free to email me</p><p>We can do a check-in. However, our poll everywhere is kind of a check-in and it is engaging.</p><p>Theory: Think-Pair-Share (Lyman) <a id="constraint-cite-6" href="#constraint-ref-6" aria-label="Reference 6">[6]</a></p></td>
+          <td><p>We would avoid immediately calling on individual students, which may increase anxiety. Instead, we would begin with anonymous Kahoot responses, provide enough thinking time, and allow students to discuss their reasoning in pairs before inviting volunteers to share.</p><p>During the two minutes for the think-pair share, we will walk around also. Encouragement is key.</p><p>We can use technology for students to submit their responses and follow-up clarification questions for engagement.</p><p>Theory: Think-Pair-Share (Lyman) <a id="constraint-cite-6" href="#constraint-ref-6" aria-label="Reference 6">[6]</a></p></td>
         </tr>
         <tr>
           <td><p>Students are talking among themselves</p></td>
