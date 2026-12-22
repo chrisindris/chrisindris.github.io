@@ -77,7 +77,7 @@ document.body.classList.add("enhanced");
 // Each map topic links directly to the teaching evidence it describes.
 const topics = {
   philosophy: [
-    "“I prefer purposeful, low-stakes problem solving, with discussion of what students found easy or difficult.”",
+    document.querySelector("#topic p").textContent,
     ["philosophy", "Read my philosophy"]
   ],
   design: [
