@@ -130,6 +130,10 @@
 .dossier .table-wrap :is(th,td) { vertical-align: top; line-height: 1.35; padding: .65rem .55rem; }
 .dossier .table-wrap p { font-size: .97rem; line-height: 1.42; margin: 0; }
 .dossier .table-wrap p+p { margin-top: .5rem; }
+.dossier .constraints ul { margin: .45rem 0; padding-left: 1.25rem; }
+.dossier .constraints li { font-size: .97rem; line-height: 1.42; }
+.dossier :is([id^="constraint-ref-"], [id^="constraint-cite-"]) { scroll-margin-top: 5rem; }
+.dossier :is([id^="constraint-ref-"], [id^="constraint-cite-"]):target { background: var(--rail); outline: 1px solid var(--line); }
 .dossier tbody tr:nth-child(even) { background: var(--rail); }
 .dossier .cols-6 table { min-width: 42rem; }
 .dossier .cols-4 table { min-width: 36rem; }
