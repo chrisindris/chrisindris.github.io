@@ -167,3 +167,26 @@ graph.addEventListener("keydown", event => {
 });
 selectNode(nodes[0]);
 markSection();
+
+// Keep all explanations visible in the source and reveal the chart once it works.
+const flowChart = document.querySelector(".flow-chart");
+const stages = flowChart.querySelectorAll("button");
+function selectStage(selected) {
+  for (const stage of stages) {
+    const active = stage === selected;
+    stage.setAttribute("aria-pressed", String(active));
+    document.getElementById(stage.getAttribute("aria-controls")).hidden = !active;
+  }
+}
+
+const flowNotes = document.querySelector(".flow-notes");
+for (const stage of stages) {
+  stage.addEventListener("click", () => {
+    selectStage(stage);
+    if (flowNotes.getBoundingClientRect().bottom > innerHeight) {
+      flowNotes.scrollIntoView({block: "nearest", behavior: "instant"});
+    }
+  });
+}
+selectStage(stages[0]);
+flowChart.hidden = false;

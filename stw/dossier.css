@@ -110,6 +110,101 @@
 #topic a::after { content: " ↘"; }
 .hint { color: var(--quiet); font-style: italic; font-size: .9rem; line-height: 1.35; margin-top: 1.25rem; }
 
+/* Conditional statements lesson */
+.lesson-flow {
+  border-block: 1px solid var(--line);
+  padding-block: 1.25rem;
+}
+.flow-chart:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.flow-chart .hint { margin: 0 0 1rem; text-align: center; }
+.flow-chart button {
+  position: relative;
+  width: 80%;
+  min-height: 2.75rem;
+  padding: .4rem;
+  background: #eaf2f8;
+  border: 1px solid #92adbf;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  line-height: 1.25;
+}
+.flow-chart .button-correct { background: #e9f1e3; border-color: #93ad84; }
+.flow-chart .button-incorrect { background: #f1e3e3; border-color: #ad8484; }
+.flow-chart .poll { background: #eaeff8; border-color: #929cbf; }
+.flow-chart .review { background: #eaebf8; border-color: #9298bf; }
+.flow-chart em { font-weight: normal; }
+.flow-chart button:hover { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.flow-chart button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: white; }
+.flow-chart > button + button { margin-top: 1.25rem; }
+.flow-chart button::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 1.25rem;
+  width: 9px;
+  background: var(--quiet);
+  clip-path: polygon(44% 0, 56% 0, 56% 68%, 100% 68%, 50% 100%, 0 68%, 44% 68%);
+}
+.flow-chart > button:first-of-type::before { content: none; }
+.flow-answers {
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  padding-block: 1.875rem;
+  background: linear-gradient(var(--quiet), var(--quiet)) center .625rem / 75% 1px no-repeat;
+}
+.flow-answers button { width: 22%; }
+.flow-answers::before, .flow-answers::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  height: .625rem;
+  border-left: 1px solid var(--quiet);
+}
+.flow-answers::before { top: 0; }
+.flow-answers::after {
+  left: 12.5%;
+  bottom: 1.25rem;
+  width: 37.5%;
+  border: dashed var(--quiet);
+  border-width: 0 0 1px 1px;
+}
+.flow-notes { scroll-margin-bottom: 1rem; }
+.flow-notes > div { break-inside: avoid; }
+.flow-notes h5 { font-size: 1.4rem; line-height: 1.2; margin: .5rem 0; }
+.flow-notes p { margin: .65rem 0; line-height: 1.5; text-align: left; }
+.flow-notes p:last-child { margin-bottom: 0; }
+.flow-notes .eyebrow { display: block; margin-top: 1rem; }
+@media screen and (min-width: 41rem) {
+  .lesson-flow:has(.flow-chart:not([hidden])) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+  .flow-chart:not([hidden]) + .flow-notes {
+    position: sticky;
+    top: 5rem;
+    padding-left: 1.5rem;
+    border-left: 2px solid var(--accent);
+  }
+  .flow-chart:not([hidden]) + .flow-notes .eyebrow { margin-top: 0; }
+}
+@media print {
+  .dossier .lesson-flow { break-inside: auto; }
+  .lesson-flow .flow-chart { display: none; }
+  .flow-notes > [hidden] { display: block !important; }
+}
+
 /* Dossier text and evidence */
 .dossier article > section > h2 { margin: 3.6rem 0 1.35rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line); font-size: 1.95rem; line-height: 1.22; }
 .dossier article > section > h2 span { color: var(--accent); font-weight: normal; font-size: 1.4rem; margin-right: .8rem; }

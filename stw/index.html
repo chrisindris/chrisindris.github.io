@@ -744,19 +744,93 @@
           <li>Understand the structure and purpose of a Python conditional block; if, elif, else</li>
           <li>Trace and evaluate variable values after passing through a conditional block.</li>
         </ul>
-        <h4>Formal Learning Assessment Approach</h4>
-        <p>Here’s a flowchart for how to approach formal learning assessments in the course (which I then deployed in this teaching session):</p>
-        <figure><a class="plate" href="media/conditionals-01.png"><img loading="lazy" decoding="async" width="1280" height="960" src="media/conditionals-01.png" alt="Decision tree for choosing a follow-up activity based on the class response to a formative question."></a></figure>
+        <h4>Formative Learning Assessment Approach</h4>
+        <p>I used the class poll to decide which mistakes to discuss first. I reviewed all four answers, starting with the most common incorrect choice and saving the correct answer for last.</p>
+        <figure class="lesson-flow" aria-label="Conditional statements assessment flowchart">
+          <div class="flow-chart" hidden>
+            <p class="hint">Select a stage or answer to read the teaching notes.</p>
+            <button type="button" aria-controls="flow-intro">Introduce/Review Content</button>
+            <button type="button" aria-controls="flow-question">Formative Assessment #1</button>
+            <button type="button" class="poll" aria-controls="flow-poll">Collect Answers (Poll #2)</button>
+            <button type="button" class="review" aria-controls="flow-order">Review Answers</button>
+            <div class="flow-answers" role="group" aria-label="First question answers">
+              <button type="button" class="button-correct" aria-controls="flow-a" aria-label="A, correct answer">A <span aria-hidden="true">✓</span></button>
+              <button type="button" class="button-incorrect" aria-controls="flow-b">B</button>
+              <button type="button" class="button-incorrect" aria-controls="flow-c">C</button>
+              <button type="button" class="button-incorrect" aria-controls="flow-d">D</button>
+            </div>
+            <button type="button" class="optional" aria-controls="flow-nested">Formative Assessment #2</button>
+            <button type="button" class="poll" aria-controls="flow-repoll">Collect Answers (Poll #2)</button>
+            <button type="button" class="review" aria-controls="flow-repeat">Review Answers</button>
+          </div>
+          <div class="flow-notes" aria-live="polite" aria-atomic="true">
+            <div id="flow-intro">
+              <span class="eyebrow">Content</span>
+              <h5>Introduce/Review Content</h5>
+              <p>Briefly teach the <code>if</code>, <code>elif</code> and <code>else</code> block, or even more briefly review if taught prior.</p>
+            </div>
+            <div id="flow-question">
+              <span class="eyebrow">First question</span>
+              <h5>Keep the choices in view</h5>
+              <p>Put the code, question and all four choices on one slide so students can trace the code without having to remember the options.</p>
+            </div>
+            <div id="flow-poll">
+              <span class="eyebrow">First poll</span>
+              <h5>Collect the responses</h5>
+              <p>The proportion of the votes for each choice, and the correct choice, will be shown to the class. Use the vote counts to decide which incorrect answer to discuss first.</p>
+            </div>
+            <div id="flow-order">
+              <span class="eyebrow">First review</span>
+              <h5>Start with the most common error</h5>
+              <p>(Assuming A is correct) Rank B, C and D by the number of votes each received. Discuss the most popular choice first, then the second and third. Finish with A, the correct answer.</p>
+            </div>
+            <div id="flow-b">
+              <span class="eyebrow">Incorrect answer · B</span>
+              <h5>Trace the reasoning behind B</h5>
+              <p>Use the slides marked B in the corner. Walk through the reasoning that could lead to B and show where it departs from what Python does.</p>
+            </div>
+            <div id="flow-c">
+              <span class="eyebrow">Incorrect answer · C</span>
+              <h5>Trace the reasoning behind C</h5>
+              <p>Use the slides marked C in the corner. Start from the assumption that led to C and trace the code to show why that result is incorrect.</p>
+            </div>
+            <div id="flow-d">
+              <span class="eyebrow">Incorrect answer · D</span>
+              <h5>Trace the reasoning behind D</h5>
+              <p>Use the slides marked D in the corner. Show how a student might arrive at D, then revisit the step where the trace went wrong.</p>
+            </div>
+            <div id="flow-a">
+              <span class="eyebrow">Correct answer · A</span>
+              <h5>Explain why A is correct</h5>
+              <p>Briefly trace the correct path, even if everyone chose A. Some students may have guessed. End here or move on to a nested conditional if time permits.</p>
+            </div>
+            <div id="flow-nested">
+              <span class="eyebrow">Optional second question</span>
+              <h5>Introduce a nested if</h5>
+              <p>If time permits, repeat with a more challenging formative assessment question which does not require any additional material to solve.</p>
+            </div>
+            <div id="flow-repoll">
+              <span class="eyebrow">Second poll</span>
+              <h5>Poll the class again</h5>
+              <p>Run the poll again. Use these new responses to decide the review order.</p>
+            </div>
+            <div id="flow-repeat">
+              <span class="eyebrow">Second review</span>
+              <h5>Use the harder example’s slides</h5>
+              <p>Switch to the separate set of slides for the harder example. Discuss all three incorrect answers from most to least popular, then explain the correct answer last.</p>
+            </div>
+          </div>
+        </figure><figcaption>Interactive flowchart for the sequence of my formative learning assessment approach.</figcaption>
         <h4>Formative Assessment</h4>
         <p>Example of our Formative Assessment slide. <a href="https://www.polleverywhere.com/">PollEverywhere</a> was used since it gave a shortlink and QR code, had a timer (to ensure that once the technology comes back out they aren’t able to use ChatGPT) and showed the anonymized results of a class poll for free.</p>
-        <figure><a class="plate" href="media/conditionals-02.png"><img loading="lazy" decoding="async" width="1570" height="888" src="media/conditionals-02.png" alt="Timed poll asking for the value of num after an if, elif and else block."></a></figure>
+        <figure><a class="plate" href="media/conditionals-02.png"><img loading="lazy" decoding="async" width="1570" height="888" src="media/conditionals-02.png" alt="Timed poll asking for the value of num after an if, elif and else block."></a><figcaption>Formative Assessment Question slide: the instructions, context, time limit and submission link are clear.</figcaption></figure>
         <p>Example of the PE layout and responses which can be shown on screen:</p>
-        <figure><a class="plate" href="media/conditionals-03.png"><img loading="lazy" decoding="async" width="2048" height="974" src="media/conditionals-03.png" alt="Poll Everywhere chart comparing responses to the Python conditional question."></a></figure>
+        <figure><a class="plate" href="media/conditionals-03.png"><img loading="lazy" decoding="async" width="2048" height="974" src="media/conditionals-03.png" alt="PollEverywhere chart comparing responses to the Python conditional question."></a><figcaption><a href="https://www.polleverywhere.com/">PollEverywhere</a> results, as displayed for the class.</figcaption></figure>
         <h4>Slides for the think-pair-share section</h4>
-        <figure><a class="plate" href="media/conditionals-04.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-04.png" alt="Think, Pair, Share instructions for individual reasoning, paired discussion and sharing."></a></figure>
-        <figure><a class="plate" href="media/conditionals-05.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-05.png" alt="Individual exercise to trace a conditional block in one minute."></a></figure>
-        <figure><a class="plate" href="media/conditionals-06.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-06.png" alt="Two-minute prompt for partners to compare and debug their answers."></a></figure>
-        <figure><a class="plate" href="media/conditionals-07.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-07.png" alt="Space to record students’ reasoning as they share solutions with the class."></a></figure>
+        <figure><a class="plate" href="media/conditionals-04.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-04.png" alt="Think, Pair, Share instructions for individual reasoning, paired discussion and sharing."></a><figcaption>Think-Pair-Share instructions presented for clarity; buttons make launching Think-Pair-Share for a particular question faster.</figcaption></figure>
+        <figure><a class="plate" href="media/conditionals-05.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-05.png" alt="Individual exercise to trace a conditional block in one minute."></a><figcaption>Individual exercise to trace a conditional block in one minute.</figcaption></figure>
+        <figure><a class="plate" href="media/conditionals-06.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-06.png" alt="Two-minute prompt for partners to compare and debug their answers."></a><figcaption>Two-minute prompt for partners to compare and debug their answers.</figcaption></figure>
+        <figure><a class="plate" href="media/conditionals-07.png"><img loading="lazy" decoding="async" width="1570" height="890" src="media/conditionals-07.png" alt="Space to record students’ reasoning as they share solutions with the class."></a><figcaption>Students are encouraged to share comments even if they are unsure of their answer. An editable scratch work field is included to record student solutions and notes live.</figcaption></figure>
       </section>
       <section aria-labelledby="tutoring">
         <h3 id="tutoring">Tutoring</h3>
@@ -790,6 +864,7 @@
       </section>
       <section aria-labelledby="accessibility">
         <h3 id="accessibility">Accessibility and Positionality</h3>
+        <p>Please refer to my <a href="#diversity">Diversity Statement</a> for discussion.</p>
         <p><a href="https://factory.cancred.ca/obv3/credentials/a1aa50ef2b8a42028353eeb4762d91c059150938">View credential</a> &ensp; <a href="https://passport.cancred.ca/app/badge/info/45278">Badge details</a></p>
         <figure><a class="plate" href="media/accessibility-01.png"><img loading="lazy" decoding="async" width="1080" height="1080" src="media/accessibility-01.png" alt="Disability Justice Ambassador badge from Toronto Metropolitan University."></a><figcaption>The above badge was received due to my service on TMU’s AAS (Accessibility and Accomodation Support Department) Student Advisory Committee.</figcaption></figure>
       </section>
@@ -812,15 +887,15 @@
 
       <section aria-labelledby="piazza">
         <h3 id="piazza">Piazza</h3>
-        <figure><a class="plate" href="media/piazza-01.png"><img loading="lazy" decoding="async" width="2048" height="964" src="media/piazza-01.png" alt="A Piazza post thanking Christopher for his help in STA107."></a></figure>
-        <p>Piazza was the platform we used for course fora at UofT in undergrad, where students can ask questions and classmates, TAs and professors can answer questions about the course content.</p><p>I was very active on Piazza throughout undergrad to the point that I had other students personally thanking me (the above screenshot from the course STA107)</p>
-        <figure><a class="plate" href="media/piazza-03.png"><img loading="lazy" decoding="async" width="2048" height="970" src="media/piazza-03.png" alt="STA107 Piazza report showing 328 contributions by Christopher Indris out of 743 class contributions."></a></figure>
+        <p>Piazza was the platform we used for course fora at UofT in undergrad, where students can ask questions and classmates, TAs and professors can answer questions about the course content.</p>
+        <figure><a class="plate" href="media/piazza-01.png"><img loading="lazy" decoding="async" width="2048" height="964" src="media/piazza-01.png" alt="A Piazza post thanking Christopher for his help in STA107."></a><figcaption>I was very active on Piazza throughout undergrad to the point that I had other students personally thanking me (the above screenshot from the course STA107).</figcaption></figure>
+        <figure><a class="plate" href="media/piazza-03.png"><img loading="lazy" decoding="async" width="2048" height="970" src="media/piazza-03.png" alt="STA107 Piazza report showing 328 contributions by Christopher Indris out of 743 class contributions."></a><figcaption>More evidence of my activity from the same course (STA107).</figcaption></figure>
         <figure><a class="plate" href="media/piazza-04.png"><img loading="lazy" decoding="async" width="1351" height="1114" src="media/piazza-04.png" alt="STA107 Piazza activity with 162 questions, a 93% answer rate and a seven-minute average response time."></a><figcaption>More evidence of my activity from the same course (STA107).</figcaption></figure>
         <figure><a class="plate" href="media/piazza-05.png"><img loading="lazy" decoding="async" width="2048" height="963" src="media/piazza-05.png" alt="Christopher Indris’s Piazza profile showing Top Student badges across courses."></a><figcaption>My Piazza profile. In the “Classes taken on Piazza” profile, the blue “TS” badge indicates “Top Student”; given to the student(s) who provide the most useful answers in that course’s Piazza forum. I was extremely active on Piazza and I enjoyed the engagement of helping others, hence the many blue badges.</figcaption></figure>
       </section>
       <section aria-labelledby="ta-feedback">
         <h3 id="ta-feedback">From Students I’ve TAed</h3>
-        <figure><a class="plate" href="media/ta-feedback-01.png"><img loading="lazy" decoding="async" width="2048" height="1379" src="media/ta-feedback-01.png" alt="An anonymized student email thanking Christopher for guidance, detailed explanations and encouragement during labs."></a></figure>
+        <figure><a class="plate" href="media/ta-feedback-01.png"><img loading="lazy" decoding="async" width="2048" height="1379" src="media/ta-feedback-01.png" alt="An anonymized student email thanking Christopher for guidance, detailed explanations and encouragement during labs."></a><figcaption>A thank-you email I received after providing a student with additional tutoring support.</figcaption></figure>
       </section>
       <section aria-labelledby="cs1loops-feedback">
         <h3 id="cs1loops-feedback">CS1 Loops Feedback</h3>
