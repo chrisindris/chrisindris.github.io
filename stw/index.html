@@ -679,19 +679,46 @@
       <section aria-labelledby="loops">
         <h3 id="loops">CS1 Loops</h3>
         <h4>Explanation</h4>
-        <p>Created a novel Think-Pair-Teach (adaptation of Think-Pair-Share intended for limited time availability).</p><p>During the TEACH section, we will go through a loop of:</p>
+        <p>Created and used Think-Pair-Teach, an adaptation of Think-Pair-Share intended for small classes when available teaching time is limited.</p>
+        <p>During the Teach section, we go through the code solution step-by-step where at each step we go through the following process:</p>
         <ul>
-          <li>Ask for hands raised</li>
-          <li>If no hands raised, we can call on a group we liked (during pair) or a group with a previous hand up</li>
+          <li>Specify which step of the code we are about to discuss</li>
+          <li>Ask for volunteers (hands raised) to “teach” that step
+            <ul>
+              <li>Make sure to acknowledge their proposal: a short follow-up question if time permits, or just saying that it was good and quickly re-explain, and then segue into the next portion for solving.</li>
+            </ul>
+          </li>
+          <li>If no hands are raised, we can call on a group who put up their hand but hasn’t been chosen yet, or we can call on a group who made a strong effort.</li>
           <li>If really nobody wants to talk, we explain it ourselves</li>
         </ul>
-        <p>Make sure to acknowledge their proposal: a short follow up question, or just saying that it was good and quickly re-explain, and then segue into the next portion for solving.</p><p>From the sources for think-pair-share:</p>
+        <h5>Justification of Teach as a replacement for Share</h5>
         <ul>
           <li>The sharing part is less valuable when only a few students’ ideas reach the whole class (<a href="#loops-cooper-2021">Cooper et al., 2021</a>). In a short lesson, I prioritize giving students time to think before answering (<a href="#loops-rowe-1986">Rowe, 1986</a>) and to discuss their reasoning with a partner (<a href="#loops-tullis-2020">Tullis &amp; Goldstone, 2020</a>).</li>
-          <li>Don’t put people on the spot</li>
-          <li>It also helps the students read the code of others (reading code and writing code are different skills)</li>
-          <li>Hence, we can do a think-pair-teach</li>
         </ul>
+        <h5>Pros and Cons:</h5>
+        <ul>
+          <li>Pros:
+            <ul>
+              <li>Requires less time (the correct solution is already written on the board)</li>
+              <li>The students learn how to write code (during the Think and Pair) while also learning to read code (during the Teach section of the pre-existing solution)</li>
+            </ul>
+          </li>
+          <li>Cons:
+            <ul>
+              <li>Much more effective for a small class, since:
+                <ul>
+                  <li>The course staff should check in with the groups during the share portion</li>
+                  <li>Students may be called upon, which is not ideal given the anxiety-to-learning ratio (<a href="#loops-cooper-2018">Cooper et al., 2018</a>); students are more willing to speak in a small class because they may feel more comfortable with their peer group.</li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <h4>Works Cited</h4>
+        <p class="citation" id="loops-cooper-2018">Cooper, K. M., Downing, V. R., &amp; Brownell, S. E. (2018). The influence of active learning practices on student anxiety in large-enrollment college science classrooms. <em>International Journal of STEM Education</em>, <em>5</em>(1), 23. <a href="https://doi.org/10.1186/s40594-018-0123-6">https://doi.org/10.1186/s40594-018-0123-6</a></p>
+        <p class="citation" id="loops-cooper-2021">Cooper, K. M., Schinske, J. N., &amp; Tanner, K. D. (2021). Reconsidering the Share of a Think–Pair–Share: Emerging Limitations, Alternatives, and Opportunities for Research. <em>CBE—Life Sciences Education</em>, <em>20</em>(1), fe1. <a href="https://doi.org/10.1187/cbe.20-08-0200">https://doi.org/10.1187/cbe.20-08-0200</a></p>
+        <p class="citation" id="loops-rowe-1986">Rowe, M. B. (1986). Wait Time: Slowing Down May Be A Way of Speeding Up! <em>Journal of Teacher Education</em>, <em>37</em>(1), 43–50. <a href="https://doi.org/10.1177/002248718603700110">https://doi.org/10.1177/002248718603700110</a></p>
+        <p class="citation" id="loops-tullis-2020">Tullis, J. G., &amp; Goldstone, R. L. (2020). Why does peer instruction benefit student learning? <em>Cognitive Research: Principles and Implications</em>, <em>5</em>(1), 15. <a href="https://doi.org/10.1186/s41235-020-00218-5">https://doi.org/10.1186/s41235-020-00218-5</a></p>
         <h4 id="loops-goals">Learning Goals</h4>
         <ul>
           <li>Understand the structure and purpose of Python for loops and while loops.</li>
@@ -699,22 +726,18 @@
         </ul>
         <h4>Slides</h4>
         <figure><a class="plate" href="media/loops-01.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-01.png" alt="Side-by-side Python for and while loops that each print the numbers one through three."></a><figcaption>Slide 1: we use clear and consistent colour coding to reduce cognitive load and also use the name in the definition to promote understanding and long-term memory.</figcaption></figure>
-        <figure><a class="plate" href="media/loops-02.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-02.png" alt="Think, Pair, Teach instructions with four minutes for each stage."></a><figcaption>Slide 2: we introduce the plan so that the students know the direction the lesson is headed</figcaption></figure>
-        <figure><a class="plate" href="media/loops-03.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-03.png" alt="Individual exercise to detect duplicate numbers using both a for loop and a while loop."></a><figcaption>Slide 3: We include the examples on this slide as well for the student who perhaps didn’t take notes for whatever reason quickly enough</figcaption></figure>
-        <figure><a class="plate" href="media/loops-04.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-04.png" alt="Paired exercise to compare and debug two solutions to the duplicate detection problem."></a><figcaption>Slide 4: again, we provide instructions</figcaption></figure>
-        <figure><a class="plate" href="media/loops-05.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-05.png" alt="A worked example using a while loop, a for loop and a flag to detect a duplicate."></a><figcaption>Slide 5: this slide may be edited live with notes from the students</figcaption></figure>
-        <h4>Works Cited</h4>
-        <p class="citation" id="loops-cooper-2021">Cooper, K. M., Schinske, J. N., &amp; Tanner, K. D. (2021). Reconsidering the share of a think–pair–share: Emerging limitations, alternatives, and opportunities for research. <em>CBE—Life Sciences Education</em>, <em>20</em>(1), fe1. <a href="https://doi.org/10.1187/cbe.20-08-0200">https://doi.org/10.1187/cbe.20-08-0200</a></p>
-        <p class="citation" id="loops-rowe-1986">Rowe, M. B. (1986). Wait time: Slowing down may be a way of speeding up! <em>Journal of Teacher Education</em>, <em>37</em>(1), 43–50. <a href="https://doi.org/10.1177/002248718603700110">https://doi.org/10.1177/002248718603700110</a></p>
-        <p class="citation" id="loops-tullis-2020">Tullis, J. G., &amp; Goldstone, R. L. (2020). Why does peer instruction benefit student learning? <em>Cognitive Research: Principles and Implications</em>, <em>5</em>(1), Article 15. <a href="https://doi.org/10.1186/s41235-020-00218-5">https://doi.org/10.1186/s41235-020-00218-5</a></p>
+        <figure><a class="plate" href="media/loops-02.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-02.png" alt="Think, Pair, Teach instructions with four minutes for each stage."></a><figcaption>Slide 2: we introduce the plan so that the students know the direction the lesson is headed.</figcaption></figure>
+        <figure><a class="plate" href="media/loops-03.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-03.png" alt="Individual exercise to detect duplicate numbers using both a for loop and a while loop."></a><figcaption>Slide 3: We include the examples on this slide as well for the student who perhaps didn’t take notes for whatever reason quickly enough.</figcaption></figure>
+        <figure><a class="plate" href="media/loops-04.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-04.png" alt="Paired exercise to compare and debug two solutions to the duplicate detection problem."></a><figcaption>Slide 4: again, we provide instructions.</figcaption></figure>
+        <figure><a class="plate" href="media/loops-05.png"><img loading="lazy" decoding="async" width="960" height="540" src="media/loops-05.png" alt="A worked example using a while loop, a for loop and a flag to detect a duplicate."></a><figcaption>Slide 5: this slide may be edited live with notes from the students.</figcaption></figure>
       </section>
       <section aria-labelledby="conditionals">
         <h3 id="conditionals">CS1 Conditionals</h3>
         <h4>Explanation</h4>
-        <p>Taught CS1 (if statements) using the following constraints:</p>
+        <p>Taught CS1 conditional blocks (if/elif/else statements) in a lesson subject to the following constraints:</p>
         <ul>
-          <li>Adapt to Formative Learning Assessments</li>
-          <li>Quiet non-participatory class</li>
+          <li>Adapt to Formative Learning Assessments: deliver an in-class assessment and adjust the lesson based on the class performace on the assessment.</li>
+          <li>Quiet non-participatory class: assume that the class by default would not actively participate in discussions or activities.</li>
         </ul>
         <h4 id="conditionals-goals">Learning Goals</h4>
         <ul>
@@ -725,7 +748,7 @@
         <p>Here’s a flowchart for how to approach formal learning assessments in the course (which I then deployed in this teaching session):</p>
         <figure><a class="plate" href="media/conditionals-01.png"><img loading="lazy" decoding="async" width="1280" height="960" src="media/conditionals-01.png" alt="Decision tree for choosing a follow-up activity based on the class response to a formative question."></a></figure>
         <h4>Formative Assessment</h4>
-        <p>Example of our Formative Assessment slide. PollEverywhere was used since it gave a shortlink and QR code, had a timer (to ensure that once the technology comes back out they aren’t able to use ChatGPT) and showed the anonymized results of a class poll for free.</p>
+        <p>Example of our Formative Assessment slide. <a href="https://www.polleverywhere.com/">PollEverywhere</a> was used since it gave a shortlink and QR code, had a timer (to ensure that once the technology comes back out they aren’t able to use ChatGPT) and showed the anonymized results of a class poll for free.</p>
         <figure><a class="plate" href="media/conditionals-02.png"><img loading="lazy" decoding="async" width="1570" height="888" src="media/conditionals-02.png" alt="Timed poll asking for the value of num after an if, elif and else block."></a></figure>
         <p>Example of the PE layout and responses which can be shown on screen:</p>
         <figure><a class="plate" href="media/conditionals-03.png"><img loading="lazy" decoding="async" width="2048" height="974" src="media/conditionals-03.png" alt="Poll Everywhere chart comparing responses to the Python conditional question."></a></figure>
