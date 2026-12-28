@@ -5,6 +5,7 @@
   --link-visited: #852f31;
   --ink: var(--body-color);
   --accent: var(--link-visited);
+  --border-positive: #6d8162;
   --quiet: #655e55;
   --paper: var(--body-bg-color);
   --line: #d8d1c5;
@@ -279,11 +280,77 @@
 .dossier .cols-3 table { min-width: 30rem; }
 .dossier .cols-2 td:first-child { width: 30%; }
 .dossier figure { margin: 1.9rem 0; }
+.dossier .subfigure-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+.dossier .subfigure-grid > figure { margin: 0; }
+.dossier .subfigure-grid > figcaption {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+.dossier .subfigure-grid .plate { width: 100%; }
+.dossier .subfigure-grid .plate img { width: 100%; max-height: 22rem; }
 .dossier .plate { display: block; width: fit-content; max-width: 100%; margin: auto; cursor: zoom-in; }
 .dossier .plate img { height: auto; max-height: 33rem; object-fit: contain; }
 .dossier .plate:hover { outline: 1px solid var(--line); }
 .dossier [src*="mentoring-"], .dossier [src*="accessibility-"] { width: 16rem; }
 .dossier figcaption { margin-top: .6rem; line-height: 1.5; color: var(--quiet); }
+/* CS1 Loops feedback */
+.dossier .survey { padding-block: 1rem; border-block: 1px solid var(--line); }
+.dossier .survey figcaption { margin: 0; color: var(--ink); font-size: 1.15rem; font-weight: bold; }
+.survey p { margin: .25rem 0 0; color: var(--quiet); }
+.survey-plot {
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  align-items: end;
+  height: 13rem;
+  margin: 2.5rem 0 2.75rem 3.25em;
+  font-size: clamp(.73rem, 2.8vw, .94rem);
+  line-height: 1;
+  box-shadow: 0 1px var(--quiet);
+  background: linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 100% 25%;
+  print-color-adjust: exact;
+}
+.survey-scale {
+  position: absolute;
+  inset: -.5em calc(100% + .5em) -.5em auto;
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: right;
+  color: var(--quiet);
+}
+.survey-bar {
+  position: relative;
+  width: 8%;
+  height: calc(100% * var(--votes) / var(--responses));
+  background: var(--border-positive);
+}
+.survey-bar > * {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.survey-bar b { bottom: calc(100% + .45em); background: var(--paper); color: var(--border-positive); }
+.survey-bar span { top: calc(100% + .65em); }
+.survey-key { margin: 0; line-height: 1.35; text-align: left; }
+.survey-key div {
+  display: flex;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .35rem 0;
+  border-top: 1px solid var(--line);
+}
+.survey-key dt { padding-left: 2.4em; font-weight: normal; }
+.survey-key b { display: inline-block; width: 2.4em; margin-left: -2.4em; color: var(--border-positive); }
+.survey-key dd { margin: 0; white-space: nowrap; }
+
 .dossier footer { padding: 1.5rem 0 3rem; margin-top: 3rem; border-top: 1px solid var(--line); }
 @media (max-width: 62rem) {
   .dossier { display: block; --gutter: clamp(1.1rem, 5vw, 3rem); }
@@ -308,6 +375,7 @@
 }
 @media (max-width: 41rem) {
   #cosmoscope { grid-template-columns: 1fr; gap: 1rem; padding: .75rem 0 1.4rem; }
+  .dossier .subfigure-grid { grid-template-columns: 1fr; }
   .network { max-width: 22rem; margin: auto; }
   .map-text { text-align: center; padding: 0; }
   #topic a { margin-inline: auto; }

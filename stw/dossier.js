@@ -86,11 +86,11 @@ const topics = {
   ],
   teaching: [
     "In the loops lesson, students solve a problem individually, compare solutions in pairs and teach the class how their code works.",
-    ["loops", "Think-Pair-Teach"], ["mt1-feedback", "Student responses"]
+    ["loops", "Think-Pair-Teach"], ["cs1loops-feedback", "Student responses"]
   ],
   feedback: [
     "Students describe how a visible timer, clear expectations and conversations at their tables shaped the lesson.",
-    ["mt1-feedback", "Feedback on CS1 Loops"], ["piazza", "Peer support on Piazza"]
+    ["cs1loops-feedback", "Feedback on CS1 Loops"], ["piazza", "Peer support on Piazza"]
   ],
   reflection: [
     "When should students work through a problem independently, and when can an AI tutor help?",
